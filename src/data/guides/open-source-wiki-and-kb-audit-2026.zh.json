@@ -1,0 +1,377 @@
+{
+  "slug": "open-source-wiki-and-kb-audit-2026",
+  "title": "2026 开源维基与知识库 SPDX 许可核验报告",
+  "subtitle": "完整列出 13 个标准 SPDX 开源自托管仓库（合计 349,458 星标）、归档状态标记，以及 5 个被排除的 NOASSERTION 项目。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅整理 2026-12-25 核验的软件许可标签与公开仓库数据，不构成劳动人事法律意见、政策合规签字意见或信息安全认证。商业部署前请由专业法务人员直接核对原仓库许可条款、传染性义务及托管要求。",
+  "sections": [
+    {
+      "heading": "核验总览：13 个纳入目录仓库，合计 349,458 星标",
+      "paragraphs": [
+        "ShelfGuillemot 在将开源维基与知识库项目纳入 180 个平台主目录之前，会先检查 GitHub 自动识别的标准 SPDX 许可字段。截至 2026-12-25，共有 13 个仓库返回单一明确的标准 SPDX 标识并进入主目录。",
+        "这 13 个标准 SPDX 仓库累计星标数精确为 349,458。其中 12 个为活跃未归档项目（合计 346,536 星标，最近提交日期均在 2026-12-22 至 2026-12-25 之间），另 1 个为已归档项目：TriliumNext/Notes（2,922 星标，最后提交日期 2025-06-24）。"
+      ],
+      "bullets": [
+        "目录分类分布：9 个项目归入内部维基（internal-wiki），4 个项目归入知识库（knowledge-base）；SOP 手册、员工内网和企业搜索分类目前均为 0 个。",
+        "被排除的 NOASSERTION 集合：共 5 个知名仓库（合计 172,887 星标），因返回 NOASSERTION 而不纳入主目录，也不计入 349,458 星标总和。",
+        "自托管成本提醒：13 个纳入项目的软件许可费均为 $0，但实际长期成本还包括服务器托管、备份、版本升级、身份验证配置与内部安全审查。"
+      ]
+    },
+    {
+      "heading": "全部 13 个标准 SPDX 纳入仓库明细表",
+      "paragraphs": [
+        "以下按 2026-12-25 核验的 GitHub 星标数从高到低完整列出 13 个仓库原名。TriliumNext/Notes 保留用于历史对比，并明确标注 [ARCHIVED]。"
+      ],
+      "table": {
+        "headers": [
+          "仓库原名",
+          "产品名",
+          "目录分类",
+          "SPDX 许可",
+          "星标数",
+          "最近提交",
+          "维护状态"
+        ],
+        "rows": [
+          [
+            "AppFlowy-IO/AppFlowy",
+            "AppFlowy",
+            "internal-wiki",
+            "AGPL-3.0",
+            "80,882",
+            "2026-12-23",
+            "活跃"
+          ],
+          [
+            "usememos/memos",
+            "Memos",
+            "knowledge-base",
+            "MIT",
+            "65,291",
+            "2026-12-25",
+            "活跃"
+          ],
+          [
+            "siyuan-note/siyuan",
+            "SiYuan",
+            "internal-wiki",
+            "AGPL-3.0",
+            "47,829",
+            "2026-12-25",
+            "活跃"
+          ],
+          [
+            "logseq/logseq",
+            "Logseq",
+            "internal-wiki",
+            "AGPL-3.0",
+            "46,057",
+            "2026-12-25",
+            "活跃"
+          ],
+          [
+            "requarks/wiki",
+            "Wiki.js",
+            "internal-wiki",
+            "AGPL-3.0",
+            "29,535",
+            "2026-12-25",
+            "活跃"
+          ],
+          [
+            "docmost/docmost",
+            "Docmost",
+            "internal-wiki",
+            "AGPL-3.0",
+            "22,739",
+            "2026-12-24",
+            "活跃"
+          ],
+          [
+            "BookStackApp/BookStack",
+            "BookStack",
+            "internal-wiki",
+            "MIT",
+            "19,186",
+            "2026-12-25",
+            "活跃（注：GitHub 简介标注 NOW MANAGED ON CODEBERG）"
+          ],
+          [
+            "gollum/gollum",
+            "Gollum",
+            "knowledge-base",
+            "MIT",
+            "14,358",
+            "2026-12-24",
+            "活跃"
+          ],
+          [
+            "hedgedoc/hedgedoc",
+            "HedgeDoc",
+            "internal-wiki",
+            "AGPL-3.0",
+            "7,633",
+            "2026-12-23",
+            "活跃"
+          ],
+          [
+            "silverbulletmd/silverbullet",
+            "SilverBullet",
+            "knowledge-base",
+            "MIT",
+            "6,892",
+            "2026-12-22",
+            "活跃"
+          ],
+          [
+            "dokuwiki/dokuwiki",
+            "DokuWiki",
+            "internal-wiki",
+            "GPL-2.0",
+            "4,775",
+            "2026-12-23",
+            "活跃"
+          ],
+          [
+            "TriliumNext/Notes",
+            "TriliumNext Notes",
+            "knowledge-base",
+            "AGPL-3.0",
+            "2,922",
+            "2025-06-24",
+            "[ARCHIVED]"
+          ],
+          [
+            "xwiki/xwiki-platform",
+            "XWiki",
+            "internal-wiki",
+            "LGPL-2.1",
+            "1,359",
+            "2026-12-25",
+            "活跃"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "按 SPDX 许可类型汇总（总计 349,458 星标）",
+      "paragraphs": [
+        "在当前自托管协作维基项目里，网络强传染性的 AGPL-3.0 占了超过三分之二的星标总量；限制较少的 MIT 许可则集中在 4 个轻量笔记或书架式维基工具中。"
+      ],
+      "table": {
+        "headers": [
+          "SPDX 标识",
+          "包含仓库",
+          "活跃 / 归档数",
+          "星标小计",
+          "占 349,458 比例"
+        ],
+        "rows": [
+          [
+            "AGPL-3.0",
+            "7 个（AppFlowy、SiYuan、Logseq、Wiki.js、Docmost、HedgeDoc、TriliumNext Notes）",
+            "6 活跃，1 归档",
+            "237,597",
+            "68.0%"
+          ],
+          [
+            "MIT",
+            "4 个（Memos、BookStack、Gollum、SilverBullet）",
+            "4 活跃，0 归档",
+            "105,727",
+            "30.3%"
+          ],
+          [
+            "GPL-2.0",
+            "1 个（DokuWiki）",
+            "1 活跃，0 归档",
+            "4,775",
+            "1.4%"
+          ],
+          [
+            "LGPL-2.1",
+            "1 个（XWiki）",
+            "1 活跃，0 归档",
+            "1,359",
+            "0.4%"
+          ],
+          [
+            "合计",
+            "13 个标准 SPDX 仓库",
+            "12 活跃，1 归档",
+            "349,458",
+            "100%（分项四舍五入）"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "被排除的 5 个 NOASSERTION 仓库（未纳入主目录）",
+      "paragraphs": [
+        "在同一次 2026-12-25 核验中，以下 5 个知名度较高的仓库在 GitHub 自动 SPDX 检测中返回 NOASSERTION，因此已从 180 个平台主目录与 349,458 星标总和中排除。"
+      ],
+      "table": {
+        "headers": [
+          "仓库原名",
+          "自动识别结果",
+          "星标数",
+          "最近提交",
+          "目录处理结果"
+        ],
+        "rows": [
+          [
+            "toeverything/AFFiNE",
+            "NOASSERTION",
+            "83,291",
+            "2026-12-25",
+            "已排除，需人工核对许可文件"
+          ],
+          [
+            "outline/outline",
+            "NOASSERTION",
+            "41,679",
+            "2026-12-25",
+            "已排除，需人工核对许可文件"
+          ],
+          [
+            "onyx-dot-app/onyx",
+            "NOASSERTION",
+            "33,923",
+            "2026-12-25",
+            "已排除，需人工核对许可文件"
+          ],
+          [
+            "TiddlyWiki/TiddlyWiki5",
+            "NOASSERTION",
+            "8,722",
+            "2026-12-25",
+            "已排除，需人工核对许可文件"
+          ],
+          [
+            "wikimedia/mediawiki",
+            "NOASSERTION",
+            "5,272",
+            "2026-12-25",
+            "已排除，需人工核对许可文件"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "为何将 NOASSERTION 项目排除出主目录",
+      "paragraphs": [
+        "当仓库的 LICENSE 文件没有完整匹配单一标准 SPDX 模板时——例如包含自定义条款、多目录混合声明、改写文本或非标准说明——GitHub 的自动识别工具会返回 NOASSERTION。将这些项目排除出主目录，是为了保证 ShelfGuillemot 内所有标为开源的条目都具备单一、无歧义的标准 SPDX 标识。",
+        "被排除并不代表项目停止维护、不安全或禁止内部使用。事实上，这 5 个仓库在 2026-12-25 都有最新提交，合计达 172,887 星标。有意选型的团队只需由法务人员直接阅读上游仓库许可文本，而不要只看自动标签。"
+      ]
+    },
+    {
+      "heading": "自托管团队选型核对建议",
+      "paragraphs": [
+        "评估开源维基与知识库时，除了功能，还应同时核对许可义务、维护状态和部署成本。"
+      ],
+      "bullets": [
+        "希望许可条款更宽松、方便内部修改：可重点看 4 个 MIT 项目（usememos/memos、BookStackApp/BookStack、gollum/gollum、silverbulletmd/silverbullet）。其中 BookStackApp/BookStack 的 GitHub 简介已注明迁往 Codeberg 管理，升级前需留意官方主仓库动态。",
+        "关注协作工作区且可接受网络传染性许可：AGPL-3.0 涵盖 AppFlowy-IO/AppFlowy、siyuan-note/siyuan、logseq/logseq、requarks/wiki、docmost/docmost 与 hedgedoc/hedgedoc。单纯内部使用较为常见；若计划修改后对外提供托管服务，须提前完成法务评审。",
+        "老牌维基引擎选项：dokuwiki/dokuwiki（GPL-2.0）与 xwiki/xwiki-platform（LGPL-2.1）在 2026 年 12 月下旬仍有代码提交。",
+        "新项目避免选用已归档仓库：TriliumNext/Notes 已标注 [ARCHIVED] 且最后提交停在 2025-06-24，建议现有用户制定迁移计划，新团队改选活跃项目。",
+        "安全审计需单独完成：ShelfGuillemot 仅核验 SPDX 标签、星标数与提交日期，不包含渗透测试、备份服务承诺或安全认证结论。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "ShelfGuillemot 纳入的 13 个标准 SPDX 仓库星标总和是多少？",
+      "a": "截至 2026-12-25，13 个仓库星标总数精确为 349,458：包括 12 个活跃未归档项目的 346,536 星标，以及已归档项目 TriliumNext/Notes 的 2,922 星标。"
+    },
+    {
+      "q": "既然 TriliumNext/Notes 已归档，为什么还列在 13 个项目中？",
+      "a": "因为该仓库仍返回明确的 AGPL-3.0 标准 SPDX 标识，属于本次 13 个标准许可项目之一。本站为其加上了醒目的 [ARCHIVED] 标记和最后提交日期 2025-06-24，便于选型团队一眼识别维护状态。"
+    },
+    {
+      "q": "toeverything/AFFiNE、outline/outline、onyx-dot-app/onyx、TiddlyWiki/TiddlyWiki5 和 wikimedia/mediawiki 计入 349,458 星标了吗？",
+      "a": "没有。这 5 个仓库均返回 NOASSERTION（合计 172,887 星标），已从 180 个平台主目录和 349,458 星标总和中排除。"
+    },
+    {
+      "q": "BookStackApp/BookStack 有哪些维护状态提醒？",
+      "a": "BookStackApp/BookStack 为 MIT 许可、19,186 星标、最近提交 2026-12-25，但其在 GitHub 上的简介明确写着 NOW MANAGED ON CODEBERG。部署与升级前请核对官方发布地址。"
+    },
+    {
+      "q": "有标准 SPDX 标签是否就不用做法务审查了？",
+      "a": "不是。SPDX 标签仅反映 GitHub 的自动许可识别结果。若团队计划修改、嵌入或对外托管 AGPL-3.0、GPL-2.0、LGPL-2.1 许可软件，仍须向专业法务人员确认具体的源码公开与分发义务。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "AppFlowy-IO/AppFlowy",
+      "url": "https://github.com/AppFlowy-IO/AppFlowy"
+    },
+    {
+      "label": "usememos/memos",
+      "url": "https://github.com/usememos/memos"
+    },
+    {
+      "label": "siyuan-note/siyuan",
+      "url": "https://github.com/siyuan-note/siyuan"
+    },
+    {
+      "label": "logseq/logseq",
+      "url": "https://github.com/logseq/logseq"
+    },
+    {
+      "label": "requarks/wiki (Wiki.js)",
+      "url": "https://github.com/requarks/wiki"
+    },
+    {
+      "label": "docmost/docmost",
+      "url": "https://github.com/docmost/docmost"
+    },
+    {
+      "label": "BookStackApp/BookStack",
+      "url": "https://github.com/BookStackApp/BookStack"
+    },
+    {
+      "label": "gollum/gollum",
+      "url": "https://github.com/gollum/gollum"
+    },
+    {
+      "label": "hedgedoc/hedgedoc",
+      "url": "https://github.com/hedgedoc/hedgedoc"
+    },
+    {
+      "label": "silverbulletmd/silverbullet",
+      "url": "https://github.com/silverbulletmd/silverbullet"
+    },
+    {
+      "label": "dokuwiki/dokuwiki",
+      "url": "https://github.com/dokuwiki/dokuwiki"
+    },
+    {
+      "label": "TriliumNext/Notes [ARCHIVED]",
+      "url": "https://github.com/TriliumNext/Notes"
+    },
+    {
+      "label": "xwiki/xwiki-platform",
+      "url": "https://github.com/xwiki/xwiki-platform"
+    },
+    {
+      "label": "toeverything/AFFiNE（已排除 NOASSERTION）",
+      "url": "https://github.com/toeverything/AFFiNE"
+    },
+    {
+      "label": "outline/outline（已排除 NOASSERTION）",
+      "url": "https://github.com/outline/outline"
+    },
+    {
+      "label": "onyx-dot-app/onyx（已排除 NOASSERTION）",
+      "url": "https://github.com/onyx-dot-app/onyx"
+    },
+    {
+      "label": "TiddlyWiki/TiddlyWiki5（已排除 NOASSERTION）",
+      "url": "https://github.com/TiddlyWiki/TiddlyWiki5"
+    },
+    {
+      "label": "wikimedia/mediawiki（已排除 NOASSERTION）",
+      "url": "https://github.com/wikimedia/mediawiki"
+    }
+  ]
+}

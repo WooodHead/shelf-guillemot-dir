@@ -1,0 +1,2172 @@
+{
+  "verifiedDate": "2026-12-25",
+  "items": [
+    {
+      "slug": "archbee",
+      "name": "Archbee",
+      "cat": "knowledge-base",
+      "model": "freemium",
+      "desc": "Product docs, internal wiki, and API portals.",
+      "url": "https://www.archbee.com",
+      "pricingUrl": "https://www.archbee.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Growing",
+        "annualMonthly": 49,
+        "monthlyRate": 59,
+        "freeTier": true,
+        "note": "Free $0; Growing $49/mo; Scaling $199/mo (+$5–$16/extra member; AI add-ons $49–$79).",
+        "sourceUrl": "https://www.archbee.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "capacities",
+      "name": "Capacities",
+      "cat": "internal-wiki",
+      "model": "freemium",
+      "desc": "Object-based note workspace and personal team wiki.",
+      "url": "https://capacities.io",
+      "pricingUrl": "https://capacities.io/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Pro",
+        "annualMonthly": 9.99,
+        "monthlyRate": 11.99,
+        "freeTier": true,
+        "note": "Free $0; Pro $9.99/mo billed yearly; Believer $12.49/mo billed yearly.",
+        "sourceUrl": "https://capacities.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "chatbase",
+      "name": "Chatbase",
+      "cat": "enterprise-search",
+      "model": "commercial",
+      "desc": "AI support and internal docs answer agent.",
+      "url": "https://www.chatbase.co",
+      "pricingUrl": "https://www.chatbase.co/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Hobby",
+        "annualMonthly": 32,
+        "monthlyRate": 40,
+        "freeTier": false,
+        "note": "Hobby $32/mo annual ($40 monthly); Basic $120/$150; Business $400/$500.",
+        "sourceUrl": "https://www.chatbase.co/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "confluence",
+      "name": "Confluence",
+      "cat": "internal-wiki",
+      "model": "freemium",
+      "desc": "Atlassian collaborative wiki, spaces, and project docs.",
+      "url": "https://www.atlassian.com/software/confluence",
+      "pricingUrl": "https://www.atlassian.com/software/confluence/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Standard",
+        "annualMonthly": 5.78,
+        "monthlyRate": 6.96,
+        "freeTier": true,
+        "note": "Free $0 (10 users); Standard $5.78/user/mo; Premium $11.16/user/mo at 300-user tier; up to 17% annual discount.",
+        "sourceUrl": "https://www.atlassian.com/software/confluence/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "connecteam",
+      "name": "Connecteam",
+      "cat": "employee-intranet",
+      "model": "freemium",
+      "desc": "All-in-one frontline employee app and intranet hub.",
+      "url": "https://connecteam.com",
+      "pricingUrl": "https://connecteam.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic",
+        "annualMonthly": 29,
+        "monthlyRate": 35,
+        "freeTier": true,
+        "note": "Free $0; Basic $29/mo annual ($35 monthly, first 30 users, +$0.80–$1/extra); Advanced $49/$59.",
+        "sourceUrl": "https://connecteam.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "craft-do",
+      "name": "Craft",
+      "cat": "internal-wiki",
+      "model": "freemium",
+      "desc": "Structured team documents and shared knowledge spaces.",
+      "url": "https://www.craft.do",
+      "pricingUrl": "https://www.craft.do/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Team",
+        "annualMonthly": 3.8,
+        "monthlyRate": 4.75,
+        "freeTier": true,
+        "note": "Free $0; Plus $6/mo annual ($8 monthly); Team $3.80/member/mo annual (min 3 members).",
+        "sourceUrl": "https://www.craft.do/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "customgpt",
+      "name": "CustomGPT.ai",
+      "cat": "enterprise-search",
+      "model": "commercial",
+      "desc": "No-code RAG knowledge bot from company files.",
+      "url": "https://customgpt.ai",
+      "pricingUrl": "https://customgpt.ai/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Standard",
+        "annualMonthly": 89.1,
+        "monthlyRate": 99,
+        "freeTier": false,
+        "note": "Standard $99/mo (10% off annual = $89.10/mo eq.); Premium $499/mo.",
+        "sourceUrl": "https://customgpt.ai/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "fibery",
+      "name": "Fibery",
+      "cat": "internal-wiki",
+      "model": "freemium",
+      "desc": "Connected workspace combining wiki docs and databases.",
+      "url": "https://fibery.io",
+      "pricingUrl": "https://fibery.io/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Standard",
+        "annualMonthly": 12,
+        "monthlyRate": 14,
+        "freeTier": true,
+        "note": "Free $0 (up to 10 users); Standard $12/user/mo annual; Pro $20/user/mo; Enterprise $40/user/mo.",
+        "sourceUrl": "https://fibery.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "helpcrunch-kb",
+      "name": "HelpCrunch KB",
+      "cat": "knowledge-base",
+      "model": "commercial",
+      "desc": "Integrated help desk and multilingual knowledge base.",
+      "url": "https://helpcrunch.com",
+      "pricingUrl": "https://helpcrunch.com/pricing.html",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic",
+        "annualMonthly": 9.6,
+        "monthlyRate": 12,
+        "freeTier": false,
+        "note": "Basic $9.60/mo annual ($12–$15 monthly); Pro $16/$20/$25; Unlimited $396/$496/$620.",
+        "sourceUrl": "https://helpcrunch.com/pricing.html",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "helpdocs",
+      "name": "HelpDocs",
+      "cat": "knowledge-base",
+      "model": "commercial",
+      "desc": "Fast hosted self-service knowledge base platform.",
+      "url": "https://www.helpdocs.io",
+      "pricingUrl": "https://www.helpdocs.io/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Start",
+        "annualMonthly": 125,
+        "monthlyRate": 150,
+        "freeTier": false,
+        "note": "Start $125/mo annual ($150 monthly); Build $350/mo; Grow $600/mo.",
+        "sourceUrl": "https://www.helpdocs.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "helpjuice",
+      "name": "Helpjuice",
+      "cat": "knowledge-base",
+      "model": "commercial",
+      "desc": "Customizable internal and customer knowledge base platform.",
+      "url": "https://helpjuice.com",
+      "pricingUrl": "https://helpjuice.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "30 Users",
+        "annualMonthly": 249,
+        "monthlyRate": 249,
+        "freeTier": false,
+        "note": "$249/mo (30 users); $449/mo (100 users); $799/mo (unlimited users).",
+        "sourceUrl": "https://helpjuice.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "heptabase",
+      "name": "Heptabase",
+      "cat": "internal-wiki",
+      "model": "commercial",
+      "desc": "Visual whiteboard wiki for deep team research.",
+      "url": "https://heptabase.com",
+      "pricingUrl": "https://heptabase.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Pro",
+        "annualMonthly": 8.99,
+        "monthlyRate": 11.99,
+        "freeTier": false,
+        "note": "Pro $8.99/mo annual; Premium $17.99/mo annual; Premium+ $53.99/mo annual.",
+        "sourceUrl": "https://heptabase.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "kipwise",
+      "name": "Kipwise",
+      "cat": "knowledge-base",
+      "model": "commercial",
+      "desc": "Slack-first team knowledge hub and doc review.",
+      "url": "https://kipwise.com",
+      "pricingUrl": "https://kipwise.com/pricing",
+      "rate": {
+        "unit": "per_workspace",
+        "planName": "Team",
+        "annualMonthly": 29,
+        "monthlyRate": 29,
+        "freeTier": false,
+        "note": "$29/workspace/mo flat workspace model (includes $5 AI credit).",
+        "sourceUrl": "https://kipwise.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "klutch-app",
+      "name": "Klutch",
+      "cat": "knowledge-base",
+      "model": "freemium",
+      "desc": "Lightweight canned responses and team knowledge base.",
+      "url": "https://klutch.app",
+      "pricingUrl": "https://klutch.app/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Pro",
+        "annualMonthly": 5,
+        "monthlyRate": 5,
+        "freeTier": true,
+        "note": "Free $0; paid tiers start from $5/mo.",
+        "sourceUrl": "https://klutch.app/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "knowledgeowl",
+      "name": "KnowledgeOwl",
+      "cat": "knowledge-base",
+      "model": "commercial",
+      "desc": "Dedicated knowledge base with flexible permission controls.",
+      "url": "https://www.knowledgeowl.com",
+      "pricingUrl": "https://www.knowledgeowl.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Standard",
+        "annualMonthly": 100,
+        "monthlyRate": 100,
+        "freeTier": false,
+        "note": "Plans start from $100/mo flat team tier.",
+        "sourceUrl": "https://www.knowledgeowl.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "myaskai",
+      "name": "MyAskAI",
+      "cat": "enterprise-search",
+      "model": "commercial",
+      "desc": "Custom AI knowledge assistant trained on docs.",
+      "url": "https://myaskai.com",
+      "pricingUrl": "https://myaskai.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Pro",
+        "annualMonthly": 130,
+        "monthlyRate": 199,
+        "freeTier": false,
+        "note": "Pro $130/mo annual ($199 monthly); white-label add-on +$49/mo.",
+        "sourceUrl": "https://myaskai.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "notion",
+      "name": "Notion",
+      "cat": "internal-wiki",
+      "model": "freemium",
+      "desc": "All-in-one team wiki, docs, and AI workspace.",
+      "url": "https://www.notion.com",
+      "pricingUrl": "https://www.notion.com/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Plus",
+        "annualMonthly": 10,
+        "monthlyRate": 12,
+        "freeTier": true,
+        "note": "Free $0; Plus $10/seat/mo annual ($12 monthly); Business $20/seat/mo annual; Enterprise custom.",
+        "sourceUrl": "https://www.notion.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "obsidian-sync",
+      "name": "Obsidian",
+      "cat": "internal-wiki",
+      "model": "commercial",
+      "desc": "Encrypted local Markdown sync and web publishing.",
+      "url": "https://obsidian.md",
+      "pricingUrl": "https://obsidian.md/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Sync",
+        "annualMonthly": 4,
+        "monthlyRate": 5,
+        "freeTier": false,
+        "note": "Sync $4/user/mo annual ($5 monthly); Publish add-on $8/site/mo annual ($10 monthly).",
+        "sourceUrl": "https://obsidian.md/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "papyrs",
+      "name": "Papyrs",
+      "cat": "internal-wiki",
+      "model": "commercial",
+      "desc": "Hosted team wiki and simple company intranet.",
+      "url": "https://papyrs.com",
+      "pricingUrl": "https://papyrs.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Team Wiki",
+        "annualMonthly": 89,
+        "monthlyRate": 99,
+        "freeTier": false,
+        "note": "Team Wiki $89/mo annual ($99 monthly); Company Wiki $347/$386; Company Intranet $899/$999.",
+        "sourceUrl": "https://papyrs.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "proprofs-kb",
+      "name": "ProProfs Knowledge Base",
+      "cat": "knowledge-base",
+      "model": "commercial",
+      "desc": "Hosted knowledge base and internal manual software.",
+      "url": "https://www.proprofskb.com",
+      "pricingUrl": "https://www.proprofs.com/knowledgebase/pricing/",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Business",
+        "annualMonthly": 49,
+        "monthlyRate": 59,
+        "freeTier": false,
+        "note": "$49/author/mo billed annually ($588/yr); AI plan $69/author/mo ($828/yr).",
+        "sourceUrl": "https://www.proprofs.com/knowledgebase/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "find-alt-recall",
+      "name": "Recall",
+      "cat": "enterprise-search",
+      "model": "freemium",
+      "desc": "AI personal knowledge graph and web summarizer.",
+      "url": "https://www.getrecall.ai",
+      "pricingUrl": "https://www.getrecall.ai/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Plus",
+        "annualMonthly": 10,
+        "monthlyRate": 12,
+        "freeTier": true,
+        "note": "Free $0; Plus $10/mo annual; Max $38/mo annual.",
+        "sourceUrl": "https://www.getrecall.ai/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "saner-ai",
+      "name": "Saner.AI",
+      "cat": "enterprise-search",
+      "model": "freemium",
+      "desc": "AI workspace for notes, emails, and recall.",
+      "url": "https://www.saner.ai",
+      "pricingUrl": "https://www.saner.ai/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 8,
+        "monthlyRate": 12,
+        "freeTier": true,
+        "note": "Free $0; Starter $8/mo annual ($12 monthly); Standard $16/$20.",
+        "sourceUrl": "https://www.saner.ai/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "screensteps",
+      "name": "ScreenSteps",
+      "cat": "sop-playbooks",
+      "model": "commercial",
+      "desc": "Decision-tree SOP and call-center support guides.",
+      "url": "https://www.screensteps.com",
+      "pricingUrl": "https://www.screensteps.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Standard",
+        "annualMonthly": 500,
+        "monthlyRate": 500,
+        "freeTier": false,
+        "note": "Starts at $6,000/yr ($500/mo eq.); higher plan $9,000/yr ($750/mo eq.).",
+        "sourceUrl": "https://www.screensteps.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "scribehow",
+      "name": "Scribe",
+      "cat": "sop-playbooks",
+      "model": "commercial",
+      "desc": "Automatic step-by-step SOP guide capture platform.",
+      "url": "https://scribehow.com",
+      "pricingUrl": "https://scribehow.com/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Pro Team",
+        "annualMonthly": 13,
+        "monthlyRate": 17,
+        "freeTier": false,
+        "note": "Pro Team $13/seat/mo annual ($17 monthly); Pro Personal $25/seat/mo annual ($35 monthly).",
+        "sourceUrl": "https://scribehow.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "slite",
+      "name": "Slite",
+      "cat": "internal-wiki",
+      "model": "commercial",
+      "desc": "AI-verified team wiki and knowledge base platform.",
+      "url": "https://slite.com",
+      "pricingUrl": "https://slite.com/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Basic",
+        "annualMonthly": 10,
+        "monthlyRate": 12,
+        "freeTier": false,
+        "note": "Basic $10/user/mo billed yearly; Pro $20/user/mo billed yearly (50 monthly credits/seat); Enterprise custom.",
+        "sourceUrl": "https://slite.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "tana-inc",
+      "name": "Tana",
+      "cat": "internal-wiki",
+      "model": "freemium",
+      "desc": "Supertag outliner workspace for structured team knowledge.",
+      "url": "https://tana.inc",
+      "pricingUrl": "https://tana.inc/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Pro",
+        "annualMonthly": 15,
+        "monthlyRate": 18,
+        "freeTier": true,
+        "note": "Free $0; Pro $15/member/mo annual; Business from $30/member/mo.",
+        "sourceUrl": "https://tana.inc/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "tango-us",
+      "name": "Tango",
+      "cat": "sop-playbooks",
+      "model": "freemium",
+      "desc": "Instant workflow capture and interactive SOP guides.",
+      "url": "https://www.tango.us",
+      "pricingUrl": "https://www.tango.us/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Pro",
+        "annualMonthly": 22,
+        "monthlyRate": 30,
+        "freeTier": true,
+        "note": "Free $0; Pro $22/user/mo annual ($30 monthly, 1–2 users baseline).",
+        "sourceUrl": "https://www.tango.us/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "tettra",
+      "name": "Tettra",
+      "cat": "knowledge-base",
+      "model": "commercial",
+      "desc": "Internal Slack-linked company wiki and Q&A hub.",
+      "url": "https://tettra.com",
+      "pricingUrl": "https://tettra.com/pricing/",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Basic",
+        "annualMonthly": 8,
+        "monthlyRate": 8,
+        "freeTier": false,
+        "note": "Starts at $8/user/mo with a 10-user minimum seat baseline.",
+        "sourceUrl": "https://tettra.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "trainual",
+      "name": "Trainual",
+      "cat": "sop-playbooks",
+      "model": "commercial",
+      "desc": "Employee onboarding, SOP playbook, and role tracker.",
+      "url": "https://trainual.com",
+      "pricingUrl": "https://trainual.com/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Core",
+        "annualMonthly": 5,
+        "monthlyRate": 5,
+        "freeTier": false,
+        "note": "Starts at $5/user/mo billed annually ($3,000/yr minimum commitment).",
+        "sourceUrl": "https://trainual.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "waybook",
+      "name": "Waybook",
+      "cat": "sop-playbooks",
+      "model": "commercial",
+      "desc": "Centralized business playbooks and onboarding checklists.",
+      "url": "https://www.waybook.com",
+      "pricingUrl": "https://www.waybook.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Core",
+        "annualMonthly": 139,
+        "monthlyRate": 175,
+        "freeTier": false,
+        "note": "Core $139/mo annual ($175 monthly, +$3–$3.75/extra member); Pro $229/$289.",
+        "sourceUrl": "https://www.waybook.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "whale-io",
+      "name": "Whale",
+      "cat": "sop-playbooks",
+      "model": "freemium",
+      "desc": "SOP documentation and staff training playbook hub.",
+      "url": "https://usewhale.io",
+      "pricingUrl": "https://usewhale.io/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Scale",
+        "annualMonthly": 299,
+        "monthlyRate": 349,
+        "freeTier": true,
+        "note": "Free $0; Scale $299/mo annual (+$29–$39/extra creator); Advance $599/mo.",
+        "sourceUrl": "https://usewhale.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "zoho-wiki",
+      "name": "Zoho Learn",
+      "cat": "internal-wiki",
+      "model": "commercial",
+      "desc": "Zoho Learn team knowledge hub and training.",
+      "url": "https://www.zoho.com/learn/",
+      "pricingUrl": "https://www.zoho.com/learn/pricing.html",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Zoho Learn",
+        "annualMonthly": 4,
+        "monthlyRate": 5,
+        "freeTier": false,
+        "note": "Starts around $4/user/mo (example: $100/mo for 25 users).",
+        "sourceUrl": "https://www.zoho.com/learn/pricing.html",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "appflowy-oss",
+      "name": "AppFlowy",
+      "cat": "internal-wiki",
+      "model": "oss",
+      "desc": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative.",
+      "url": "https://github.com/AppFlowy-IO/AppFlowy",
+      "pricingUrl": "https://github.com/AppFlowy-IO/AppFlowy",
+      "rate": null,
+      "oss": {
+        "repo": "AppFlowy-IO/AppFlowy",
+        "license": "AGPL-3.0",
+        "stars": 80882,
+        "pushedAt": "2026-12-23"
+      }
+    },
+    {
+      "slug": "memos-oss",
+      "name": "Memos",
+      "cat": "knowledge-base",
+      "model": "oss",
+      "desc": "Memos is an open-source, self-hosted note-taking app that brings your everyday.",
+      "url": "https://github.com/usememos/memos",
+      "pricingUrl": "https://github.com/usememos/memos",
+      "rate": null,
+      "oss": {
+        "repo": "usememos/memos",
+        "license": "MIT",
+        "stars": 65291,
+        "pushedAt": "2026-12-25"
+      }
+    },
+    {
+      "slug": "siyuan-oss",
+      "name": "SiYuan",
+      "cat": "internal-wiki",
+      "model": "oss",
+      "desc": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI.",
+      "url": "https://github.com/siyuan-note/siyuan",
+      "pricingUrl": "https://github.com/siyuan-note/siyuan",
+      "rate": null,
+      "oss": {
+        "repo": "siyuan-note/siyuan",
+        "license": "AGPL-3.0",
+        "stars": 47829,
+        "pushedAt": "2026-12-25"
+      }
+    },
+    {
+      "slug": "logseq-oss",
+      "name": "Logseq",
+      "cat": "internal-wiki",
+      "model": "oss",
+      "desc": "A privacy-first, open-source platform for knowledge management and collaboration..",
+      "url": "https://github.com/logseq/logseq",
+      "pricingUrl": "https://github.com/logseq/logseq",
+      "rate": null,
+      "oss": {
+        "repo": "logseq/logseq",
+        "license": "AGPL-3.0",
+        "stars": 46057,
+        "pushedAt": "2026-12-25"
+      }
+    },
+    {
+      "slug": "wikijs-oss",
+      "name": "Wiki.js",
+      "cat": "internal-wiki",
+      "model": "oss",
+      "desc": "Wiki.js | Next Generation Open Source Wiki",
+      "url": "https://github.com/requarks/wiki",
+      "pricingUrl": "https://github.com/requarks/wiki",
+      "rate": null,
+      "oss": {
+        "repo": "requarks/wiki",
+        "license": "AGPL-3.0",
+        "stars": 29535,
+        "pushedAt": "2026-12-25"
+      }
+    },
+    {
+      "slug": "docmost-oss",
+      "name": "Docmost",
+      "cat": "internal-wiki",
+      "model": "oss",
+      "desc": "Docmost is an open-source collaborative wiki and documentation software. It is an.",
+      "url": "https://github.com/docmost/docmost",
+      "pricingUrl": "https://github.com/docmost/docmost",
+      "rate": null,
+      "oss": {
+        "repo": "docmost/docmost",
+        "license": "AGPL-3.0",
+        "stars": 22739,
+        "pushedAt": "2026-12-24"
+      }
+    },
+    {
+      "slug": "bookstack-oss",
+      "name": "BookStack",
+      "cat": "internal-wiki",
+      "model": "oss",
+      "desc": "Open-source self-hosted wiki platform (MIT).",
+      "url": "https://github.com/BookStackApp/BookStack",
+      "pricingUrl": "https://github.com/BookStackApp/BookStack",
+      "rate": null,
+      "oss": {
+        "repo": "BookStackApp/BookStack",
+        "license": "MIT",
+        "stars": 19186,
+        "pushedAt": "2026-12-25"
+      }
+    },
+    {
+      "slug": "gollum-oss",
+      "name": "Gollum",
+      "cat": "knowledge-base",
+      "model": "oss",
+      "desc": "A simple, Git-powered wiki with a local frontend and support for many kinds of markup.",
+      "url": "https://github.com/gollum/gollum",
+      "pricingUrl": "https://github.com/gollum/gollum",
+      "rate": null,
+      "oss": {
+        "repo": "gollum/gollum",
+        "license": "MIT",
+        "stars": 14358,
+        "pushedAt": "2026-12-24"
+      }
+    },
+    {
+      "slug": "hedgedoc-oss",
+      "name": "HedgeDoc",
+      "cat": "internal-wiki",
+      "model": "oss",
+      "desc": "HedgeDoc - Ideas grow better together",
+      "url": "https://github.com/hedgedoc/hedgedoc",
+      "pricingUrl": "https://github.com/hedgedoc/hedgedoc",
+      "rate": null,
+      "oss": {
+        "repo": "hedgedoc/hedgedoc",
+        "license": "AGPL-3.0",
+        "stars": 7633,
+        "pushedAt": "2026-12-23"
+      }
+    },
+    {
+      "slug": "silverbullet-oss",
+      "name": "SilverBullet",
+      "cat": "knowledge-base",
+      "model": "oss",
+      "desc": "The malleable knowledge base for you and your team. Powered by Markdown and Lua.",
+      "url": "https://github.com/silverbulletmd/silverbullet",
+      "pricingUrl": "https://github.com/silverbulletmd/silverbullet",
+      "rate": null,
+      "oss": {
+        "repo": "silverbulletmd/silverbullet",
+        "license": "MIT",
+        "stars": 6892,
+        "pushedAt": "2026-12-22"
+      }
+    },
+    {
+      "slug": "dokuwiki-oss",
+      "name": "DokuWiki",
+      "cat": "internal-wiki",
+      "model": "oss",
+      "desc": "The DokuWiki Open Source Wiki Engine",
+      "url": "https://github.com/dokuwiki/dokuwiki",
+      "pricingUrl": "https://github.com/dokuwiki/dokuwiki",
+      "rate": null,
+      "oss": {
+        "repo": "dokuwiki/dokuwiki",
+        "license": "GPL-2.0",
+        "stars": 4775,
+        "pushedAt": "2026-12-23"
+      }
+    },
+    {
+      "slug": "trilium-oss",
+      "name": "TriliumNext Notes",
+      "cat": "knowledge-base",
+      "model": "oss",
+      "desc": "Build your personal knowledge base with TriliumNext Notes",
+      "url": "https://github.com/TriliumNext/Notes",
+      "pricingUrl": "https://github.com/TriliumNext/Notes",
+      "rate": null,
+      "oss": {
+        "repo": "TriliumNext/Notes",
+        "license": "AGPL-3.0",
+        "stars": 2922,
+        "pushedAt": "2025-06-24",
+        "archived": true
+      }
+    },
+    {
+      "slug": "xwiki-oss",
+      "name": "XWiki",
+      "cat": "internal-wiki",
+      "model": "oss",
+      "desc": "The XWiki platform",
+      "url": "https://github.com/xwiki/xwiki-platform",
+      "pricingUrl": "https://github.com/xwiki/xwiki-platform",
+      "rate": null,
+      "oss": {
+        "repo": "xwiki/xwiki-platform",
+        "license": "LGPL-2.1",
+        "stars": 1359,
+        "pushedAt": "2026-12-25"
+      }
+    },
+    {
+      "slug": "addsearch",
+      "name": "AddSearch",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://www.addsearch.com",
+      "pricingUrl": "https://www.addsearch.com",
+      "rate": null
+    },
+    {
+      "slug": "airmanual",
+      "name": "AirManual",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.airmanual.co",
+      "pricingUrl": "https://www.airmanual.co",
+      "rate": null
+    },
+    {
+      "slug": "aisera",
+      "name": "Aisera",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://aisera.com",
+      "pricingUrl": "https://aisera.com",
+      "rate": null
+    },
+    {
+      "slug": "almanac-io",
+      "name": "Almanac",
+      "cat": "internal-wiki",
+      "model": "quote",
+      "desc": "Collaborative internal wiki and team docs workspace.",
+      "url": "https://almanac.io",
+      "pricingUrl": "https://almanac.io",
+      "rate": null
+    },
+    {
+      "slug": "anytype",
+      "name": "Anytype",
+      "cat": "internal-wiki",
+      "model": "quote",
+      "desc": "Collaborative internal wiki and team docs workspace.",
+      "url": "https://anytype.io",
+      "pricingUrl": "https://anytype.io",
+      "rate": null
+    },
+    {
+      "slug": "appspace",
+      "name": "Appspace",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.appspace.com",
+      "pricingUrl": "https://www.appspace.com",
+      "rate": null
+    },
+    {
+      "slug": "arcadesop",
+      "name": "Arcade",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.arcade.software",
+      "pricingUrl": "https://www.arcade.software",
+      "rate": null
+    },
+    {
+      "slug": "nicokb",
+      "name": "Atlassian JSM KB",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://www.atlassian.com/software/jira/service-management",
+      "pricingUrl": "https://www.atlassian.com/software/jira/service-management",
+      "rate": null
+    },
+    {
+      "slug": "axero",
+      "name": "Axero",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://axerosolutions.com",
+      "pricingUrl": "https://axerosolutions.com",
+      "rate": null
+    },
+    {
+      "slug": "azumuta",
+      "name": "Azumuta",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.azumuta.com",
+      "pricingUrl": "https://www.azumuta.com",
+      "rate": null
+    },
+    {
+      "slug": "bear-app",
+      "name": "Bear",
+      "cat": "internal-wiki",
+      "model": "quote",
+      "desc": "Collaborative internal wiki and team docs workspace.",
+      "url": "https://bear.app",
+      "pricingUrl": "https://bear.app",
+      "rate": null
+    },
+    {
+      "slug": "beekeeper",
+      "name": "Beekeeper",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.beekeeper.io",
+      "pricingUrl": "https://www.beekeeper.io",
+      "rate": null
+    },
+    {
+      "slug": "betterdocs",
+      "name": "BetterDocs",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://betterdocs.co",
+      "pricingUrl": "https://betterdocs.co",
+      "rate": null
+    },
+    {
+      "slug": "bit-ai",
+      "name": "Bit.ai",
+      "cat": "internal-wiki",
+      "model": "quote",
+      "desc": "Collaborative internal wiki and team docs workspace.",
+      "url": "https://bit.ai",
+      "pricingUrl": "https://bit.ai",
+      "rate": null
+    },
+    {
+      "slug": "bitrix24-intra",
+      "name": "Bitrix24 Intranet",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.bitrix24.com",
+      "pricingUrl": "https://www.bitrix24.com",
+      "rate": null
+    },
+    {
+      "slug": "bizmanualz",
+      "name": "Bizmanualz",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.bizmanualz.com",
+      "pricingUrl": "https://www.bizmanualz.com",
+      "rate": null
+    },
+    {
+      "slug": "blink-app",
+      "name": "Blink",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://joinblink.com",
+      "pricingUrl": "https://joinblink.com",
+      "rate": null
+    },
+    {
+      "slug": "bloomfire",
+      "name": "Bloomfire",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://bloomfire.com",
+      "pricingUrl": "https://bloomfire.com",
+      "rate": null
+    },
+    {
+      "slug": "poliite-alt-cerk",
+      "name": "Cerkl Broadcast",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://cerkl.com",
+      "pricingUrl": "https://cerkl.com",
+      "rate": null
+    },
+    {
+      "slug": "claromentis",
+      "name": "Claromentis",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.claromentis.com",
+      "pricingUrl": "https://www.claromentis.com",
+      "rate": null
+    },
+    {
+      "slug": "clickhelp",
+      "name": "ClickHelp",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://clickhelp.com",
+      "pricingUrl": "https://clickhelp.com",
+      "rate": null
+    },
+    {
+      "slug": "clickup-docs",
+      "name": "ClickUp Docs",
+      "cat": "internal-wiki",
+      "model": "quote",
+      "desc": "Nested team wiki docs tied to tasks.",
+      "url": "https://clickup.com/features/docs",
+      "pricingUrl": "https://clickup.com/features/docs",
+      "rate": null
+    },
+    {
+      "slug": "krisp-alt-chron",
+      "name": "Clover",
+      "cat": "internal-wiki",
+      "model": "quote",
+      "desc": "Collaborative internal wiki and team docs workspace.",
+      "url": "https://cloverapp.com",
+      "pricingUrl": "https://cloverapp.com",
+      "rate": null
+    },
+    {
+      "slug": "coda",
+      "name": "Coda",
+      "cat": "internal-wiki",
+      "model": "quote",
+      "desc": "Doc workspace combining wiki pages and tables.",
+      "url": "https://coda.io",
+      "pricingUrl": "https://coda.io",
+      "rate": null
+    },
+    {
+      "slug": "curious-alt-cmd",
+      "name": "CommandBar",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://www.commandbar.com",
+      "pricingUrl": "https://www.commandbar.com",
+      "rate": null
+    },
+    {
+      "slug": "dante-ai",
+      "name": "Dante AI",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://www.dante-ai.com",
+      "pricingUrl": "https://www.dante-ai.com",
+      "rate": null
+    },
+    {
+      "slug": "dashworks",
+      "name": "Dashworks",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://www.dashworks.ai",
+      "pricingUrl": "https://www.dashworks.ai",
+      "rate": null
+    },
+    {
+      "slug": "docsie",
+      "name": "Docsie",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://www.docsie.io",
+      "pricingUrl": "https://www.docsie.io",
+      "rate": null
+    },
+    {
+      "slug": "document360",
+      "name": "Document360",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://document360.com",
+      "pricingUrl": "https://document360.com",
+      "rate": null
+    },
+    {
+      "slug": "dozuki",
+      "name": "Dozuki",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.dozuki.com",
+      "pricingUrl": "https://www.dozuki.com",
+      "rate": null
+    },
+    {
+      "slug": "dropbox-paper",
+      "name": "Dropbox Paper",
+      "cat": "internal-wiki",
+      "model": "quote",
+      "desc": "Collaborative cloud document workspace for fast specs.",
+      "url": "https://www.dropbox.com/paper",
+      "pricingUrl": "https://www.dropbox.com/paper",
+      "rate": null
+    },
+    {
+      "slug": "dust-tt",
+      "name": "Dust",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://dust.tt",
+      "pricingUrl": "https://dust.tt",
+      "rate": null
+    },
+    {
+      "slug": "echokb",
+      "name": "Echo Knowledge Base",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://www.echoknowledgebase.com",
+      "pricingUrl": "https://www.echoknowledgebase.com",
+      "rate": null
+    },
+    {
+      "slug": "egain",
+      "name": "eGain",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://www.egain.com",
+      "pricingUrl": "https://www.egain.com",
+      "rate": null
+    },
+    {
+      "slug": "elastic-es",
+      "name": "Elastic Workplace Search",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://www.elastic.co",
+      "pricingUrl": "https://www.elastic.co",
+      "rate": null
+    },
+    {
+      "slug": "elcom",
+      "name": "Elcom",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.elcom.com.au",
+      "pricingUrl": "https://www.elcom.com.au",
+      "rate": null
+    },
+    {
+      "slug": "elevio",
+      "name": "Elevio",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://elev.io",
+      "pricingUrl": "https://elev.io",
+      "rate": null
+    },
+    {
+      "slug": "featurebase-kb",
+      "name": "Featurebase Help",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://www.featurebase.app",
+      "pricingUrl": "https://www.featurebase.app",
+      "rate": null
+    },
+    {
+      "slug": "firstup",
+      "name": "Firstup",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://firstup.io",
+      "pricingUrl": "https://firstup.io",
+      "rate": null
+    },
+    {
+      "slug": "flip-app",
+      "name": "Flip",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.getflip.com",
+      "pricingUrl": "https://www.getflip.com",
+      "rate": null
+    },
+    {
+      "slug": "freshdesk-kb",
+      "name": "Freshdesk Knowledge Base",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://www.freshworks.com/freshdesk/",
+      "pricingUrl": "https://www.freshworks.com/freshdesk/",
+      "rate": null
+    },
+    {
+      "slug": "glean",
+      "name": "Glean",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://www.glean.com",
+      "pricingUrl": "https://www.glean.com",
+      "rate": null
+    },
+    {
+      "slug": "glitter-ai",
+      "name": "Glitter AI",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.glitter.io",
+      "pricingUrl": "https://www.glitter.io",
+      "rate": null
+    },
+    {
+      "slug": "gluu-biz",
+      "name": "Gluu",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://gluu.biz",
+      "pricingUrl": "https://gluu.biz",
+      "rate": null
+    },
+    {
+      "slug": "google-sites",
+      "name": "Google Workspace Sites",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://workspace.google.com/products/sites/",
+      "pricingUrl": "https://workspace.google.com/products/sites/",
+      "rate": null
+    },
+    {
+      "slug": "go-search",
+      "name": "GoSearch",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://www.gosearch.ai",
+      "pricingUrl": "https://www.gosearch.ai",
+      "rate": null
+    },
+    {
+      "slug": "guidde",
+      "name": "Guidde",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.guidde.com",
+      "pricingUrl": "https://www.guidde.com",
+      "rate": null
+    },
+    {
+      "slug": "guru",
+      "name": "Guru",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "AI-verified enterprise knowledge and browser card answers.",
+      "url": "https://www.getguru.com",
+      "pricingUrl": "https://www.getguru.com",
+      "rate": null
+    },
+    {
+      "slug": "happeo",
+      "name": "Happeo",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.happeo.com",
+      "pricingUrl": "https://www.happeo.com",
+      "rate": null
+    },
+    {
+      "slug": "happyfox-kb",
+      "name": "HappyFox KB",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://www.happyfox.com",
+      "pricingUrl": "https://www.happyfox.com",
+      "rate": null
+    },
+    {
+      "slug": "haystack-team",
+      "name": "Haystack",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.haystackteam.com",
+      "pricingUrl": "https://www.haystackteam.com",
+      "rate": null
+    },
+    {
+      "slug": "hebba",
+      "name": "Hebbia",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://www.hebbia.com",
+      "pricingUrl": "https://www.hebbia.com",
+      "rate": null
+    },
+    {
+      "slug": "helpscout-docs",
+      "name": "Help Scout Docs",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://www.helpscout.com/docs/",
+      "pricingUrl": "https://www.helpscout.com/docs/",
+      "rate": null
+    },
+    {
+      "slug": "helpshelf",
+      "name": "HelpShelf",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://www.helpshelf.co",
+      "pricingUrl": "https://www.helpshelf.co",
+      "rate": null
+    },
+    {
+      "slug": "herokb",
+      "name": "Heroic KB",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://herothemes.com",
+      "pricingUrl": "https://herothemes.com",
+      "rate": null
+    },
+    {
+      "slug": "intranet-connections",
+      "name": "IC (Intranet Connections)",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.intranetconnections.com",
+      "pricingUrl": "https://www.intranetconnections.com",
+      "rate": null
+    },
+    {
+      "slug": "igloo-soft",
+      "name": "Igloo Software",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.igloosoftware.com",
+      "pricingUrl": "https://www.igloosoftware.com",
+      "rate": null
+    },
+    {
+      "slug": "inkeep",
+      "name": "Inkeep",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://inkeep.com",
+      "pricingUrl": "https://inkeep.com",
+      "rate": null
+    },
+    {
+      "slug": "interact-int",
+      "name": "Interact",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.interactsoftware.com",
+      "pricingUrl": "https://www.interactsoftware.com",
+      "rate": null
+    },
+    {
+      "slug": "intercom-art",
+      "name": "Intercom Help Center",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://www.intercom.com/knowledge-base",
+      "pricingUrl": "https://www.intercom.com/knowledge-base",
+      "rate": null
+    },
+    {
+      "slug": "involv",
+      "name": "Involv Intranet",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.involv-intranet.com",
+      "pricingUrl": "https://www.involv-intranet.com",
+      "rate": null
+    },
+    {
+      "slug": "iorad",
+      "name": "iorad",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.iorad.com",
+      "pricingUrl": "https://www.iorad.com",
+      "rate": null
+    },
+    {
+      "slug": "jostle",
+      "name": "Jostle",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://jostle.me",
+      "pricingUrl": "https://jostle.me",
+      "rate": null
+    },
+    {
+      "slug": "pry-alt-kodos",
+      "name": "Klu",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://klu.so",
+      "pricingUrl": "https://klu.so",
+      "rate": null
+    },
+    {
+      "slug": "kms-lighthouse",
+      "name": "KMS Lighthouse",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://www.kmslh.com",
+      "pricingUrl": "https://www.kmslh.com",
+      "rate": null
+    },
+    {
+      "slug": "knowmax",
+      "name": "Knowmax",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://knowmax.ai",
+      "pricingUrl": "https://knowmax.ai",
+      "rate": null
+    },
+    {
+      "slug": "kore-ai",
+      "name": "Kore.ai",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://kore.ai",
+      "pricingUrl": "https://kore.ai",
+      "rate": null
+    },
+    {
+      "slug": "kustomer-kb",
+      "name": "Kustomer KB",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://www.kustomer.com",
+      "pricingUrl": "https://www.kustomer.com",
+      "rate": null
+    },
+    {
+      "slug": "lark-suite",
+      "name": "Lark",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.larksuite.com",
+      "pricingUrl": "https://www.larksuite.com",
+      "rate": null
+    },
+    {
+      "slug": "layerpath",
+      "name": "Layerpath",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.layerpath.com",
+      "pricingUrl": "https://www.layerpath.com",
+      "rate": null
+    },
+    {
+      "slug": "liveagent-kb",
+      "name": "LiveAgent KB",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://www.liveagent.com",
+      "pricingUrl": "https://www.liveagent.com",
+      "rate": null
+    },
+    {
+      "slug": "huddle-docs",
+      "name": "Loop (Microsoft)",
+      "cat": "internal-wiki",
+      "model": "quote",
+      "desc": "Collaborative internal wiki and team docs workspace.",
+      "url": "https://loop.cloud.microsoft",
+      "pricingUrl": "https://loop.cloud.microsoft",
+      "rate": null
+    },
+    {
+      "slug": "lumapps",
+      "name": "LumApps",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.lumapps.com",
+      "pricingUrl": "https://www.lumapps.com",
+      "rate": null
+    },
+    {
+      "slug": "madcap-flare",
+      "name": "MadCap Flare",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://www.madcapsoftware.com",
+      "pricingUrl": "https://www.madcapsoftware.com",
+      "rate": null
+    },
+    {
+      "slug": "mangoapps",
+      "name": "MangoApps",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.mangoapps.com",
+      "pricingUrl": "https://www.mangoapps.com",
+      "rate": null
+    },
+    {
+      "slug": "manifestly",
+      "name": "Manifestly",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.manifest.ly",
+      "pricingUrl": "https://www.manifest.ly",
+      "rate": null
+    },
+    {
+      "slug": "mem-ai",
+      "name": "Mem",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://get.mem.ai",
+      "pricingUrl": "https://get.mem.ai",
+      "rate": null
+    },
+    {
+      "slug": "mendable",
+      "name": "Mendable",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://www.mendable.ai",
+      "pricingUrl": "https://www.mendable.ai",
+      "rate": null
+    },
+    {
+      "slug": "sharepoint-intra",
+      "name": "Microsoft Viva Engage",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.microsoft.com/en-us/microsoft-viva",
+      "pricingUrl": "https://www.microsoft.com/en-us/microsoft-viva",
+      "rate": null
+    },
+    {
+      "slug": "moveworks",
+      "name": "Moveworks",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://www.moveworks.com",
+      "pricingUrl": "https://www.moveworks.com",
+      "rate": null
+    },
+    {
+      "slug": "navattic-sop",
+      "name": "Navattic",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.navattic.com",
+      "pricingUrl": "https://www.navattic.com",
+      "rate": null
+    },
+    {
+      "slug": "intranets-noodle",
+      "name": "Noodle Intranet",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.vialect.com",
+      "pricingUrl": "https://www.vialect.com",
+      "rate": null
+    },
+    {
+      "slug": "nuclino",
+      "name": "Nuclino",
+      "cat": "internal-wiki",
+      "model": "quote",
+      "desc": "Fast lightweight wiki and team documentation board.",
+      "url": "https://www.nuclino.com",
+      "pricingUrl": "https://www.nuclino.com",
+      "rate": null
+    },
+    {
+      "slug": "oak-engage",
+      "name": "Oak Engage",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.oak.com",
+      "pricingUrl": "https://www.oak.com",
+      "rate": null
+    },
+    {
+      "slug": "paligo",
+      "name": "Paligo",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://paligo.net",
+      "pricingUrl": "https://paligo.net",
+      "rate": null
+    },
+    {
+      "slug": "pipefy-sop",
+      "name": "Pipefy",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.pipefy.com",
+      "pricingUrl": "https://www.pipefy.com",
+      "rate": null
+    },
+    {
+      "slug": "poka-io",
+      "name": "Poka",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.poka.io",
+      "pricingUrl": "https://www.poka.io",
+      "rate": null
+    },
+    {
+      "slug": "poppulo",
+      "name": "Poppulo",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.poppulo.com",
+      "pricingUrl": "https://www.poppulo.com",
+      "rate": null
+    },
+    {
+      "slug": "procedureflow",
+      "name": "ProcedureFlow",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://procedureflow.com",
+      "pricingUrl": "https://procedureflow.com",
+      "rate": null
+    },
+    {
+      "slug": "process-st",
+      "name": "Process Street",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.process.st",
+      "pricingUrl": "https://www.process.st",
+      "rate": null
+    },
+    {
+      "slug": "processplan",
+      "name": "ProcessPlan",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://processplan.com",
+      "pricingUrl": "https://processplan.com",
+      "rate": null
+    },
+    {
+      "slug": "pulp-intra",
+      "name": "Pulpstream",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.pulpstream.com",
+      "pricingUrl": "https://www.pulpstream.com",
+      "rate": null
+    },
+    {
+      "slug": "cloudfind",
+      "name": "Qatalog",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://qatalog.com",
+      "pricingUrl": "https://qatalog.com",
+      "rate": null
+    },
+    {
+      "slug": "quip",
+      "name": "Quip",
+      "cat": "internal-wiki",
+      "model": "quote",
+      "desc": "Salesforce-linked collaborative docs and spreadsheets.",
+      "url": "https://quip.com",
+      "pricingUrl": "https://quip.com",
+      "rate": null
+    },
+    {
+      "slug": "reflect-app",
+      "name": "Reflect",
+      "cat": "internal-wiki",
+      "model": "quote",
+      "desc": "Collaborative internal wiki and team docs workspace.",
+      "url": "https://reflect.app",
+      "pricingUrl": "https://reflect.app",
+      "rate": null
+    },
+    {
+      "slug": "rever-ops",
+      "name": "Rever",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://reverscore.com",
+      "pricingUrl": "https://reverscore.com",
+      "rate": null
+    },
+    {
+      "slug": "roam-research",
+      "name": "Roam Research",
+      "cat": "internal-wiki",
+      "model": "quote",
+      "desc": "Collaborative internal wiki and team docs workspace.",
+      "url": "https://roamresearch.com",
+      "pricingUrl": "https://roamresearch.com",
+      "rate": null
+    },
+    {
+      "slug": "athena-alt-dify",
+      "name": "Sana AI",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://sanalabs.com",
+      "pricingUrl": "https://sanalabs.com",
+      "rate": null
+    },
+    {
+      "slug": "search-io",
+      "name": "Search.io",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://www.search.io",
+      "pricingUrl": "https://www.search.io",
+      "rate": null
+    },
+    {
+      "slug": "searchstax",
+      "name": "SearchStax",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://www.searchstax.com",
+      "pricingUrl": "https://www.searchstax.com",
+      "rate": null
+    },
+    {
+      "slug": "searchunify",
+      "name": "SearchUnify",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://www.searchunify.com",
+      "pricingUrl": "https://www.searchunify.com",
+      "rate": null
+    },
+    {
+      "slug": "shelf-io",
+      "name": "Shelf",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.shelf.io",
+      "pricingUrl": "https://www.shelf.io",
+      "rate": null
+    },
+    {
+      "slug": "simpplr",
+      "name": "Simpplr",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.simpplr.com",
+      "pricingUrl": "https://www.simpplr.com",
+      "rate": null
+    },
+    {
+      "slug": "sinequa",
+      "name": "Sinequa",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://www.sinequa.com",
+      "pricingUrl": "https://www.sinequa.com",
+      "rate": null
+    },
+    {
+      "slug": "slab",
+      "name": "Slab",
+      "cat": "internal-wiki",
+      "model": "quote",
+      "desc": "Modern internal wiki with unified team search.",
+      "url": "https://slab.com",
+      "pricingUrl": "https://slab.com",
+      "rate": null
+    },
+    {
+      "slug": "slimwiki",
+      "name": "SlimWiki",
+      "cat": "internal-wiki",
+      "model": "quote",
+      "desc": "Collaborative internal wiki and team docs workspace.",
+      "url": "https://slimwiki.com",
+      "pricingUrl": "https://slimwiki.com",
+      "rate": null
+    },
+    {
+      "slug": "slingshot-app",
+      "name": "Slingshot",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://www.slingshotapp.io",
+      "pricingUrl": "https://www.slingshotapp.io",
+      "rate": null
+    },
+    {
+      "slug": "sociabble",
+      "name": "Sociabble",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.sociabble.com",
+      "pricingUrl": "https://www.sociabble.com",
+      "rate": null
+    },
+    {
+      "slug": "speakap",
+      "name": "Speakap",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.speakap.com",
+      "pricingUrl": "https://www.speakap.com",
+      "rate": null
+    },
+    {
+      "slug": "spekit",
+      "name": "Spekit",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://spekit.com",
+      "pricingUrl": "https://spekit.com",
+      "rate": null
+    },
+    {
+      "slug": "ask-ai-st",
+      "name": "Stack AI",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://www.stack-ai.com",
+      "pricingUrl": "https://www.stack-ai.com",
+      "rate": null
+    },
+    {
+      "slug": "staffbase",
+      "name": "Staffbase",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://staffbase.com",
+      "pricingUrl": "https://staffbase.com",
+      "rate": null
+    },
+    {
+      "slug": "stonly",
+      "name": "Stonly",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://stonly.com",
+      "pricingUrl": "https://stonly.com",
+      "rate": null
+    },
+    {
+      "slug": "supademo-sop",
+      "name": "Supademo",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://supademo.com",
+      "pricingUrl": "https://supademo.com",
+      "rate": null
+    },
+    {
+      "slug": "sweetprocess",
+      "name": "SweetProcess",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.sweetprocess.com",
+      "pricingUrl": "https://www.sweetprocess.com",
+      "rate": null
+    },
+    {
+      "slug": "swiftype",
+      "name": "Swiftype",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://swiftype.com",
+      "pricingUrl": "https://swiftype.com",
+      "rate": null
+    },
+    {
+      "slug": "swipeguide",
+      "name": "SwipeGuide",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.swipeguide.com",
+      "pricingUrl": "https://www.swipeguide.com",
+      "rate": null
+    },
+    {
+      "slug": "systemhub",
+      "name": "systemHUB",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.systemhub.com",
+      "pricingUrl": "https://www.systemhub.com",
+      "rate": null
+    },
+    {
+      "slug": "tallyfy",
+      "name": "Tallyfy",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://tallyfy.com",
+      "pricingUrl": "https://tallyfy.com",
+      "rate": null
+    },
+    {
+      "slug": "thoughtfarmer",
+      "name": "ThoughtFarmer",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.thoughtfarmer.com",
+      "pricingUrl": "https://www.thoughtfarmer.com",
+      "rate": null
+    },
+    {
+      "slug": "unily",
+      "name": "Unily",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.unily.com",
+      "pricingUrl": "https://www.unily.com",
+      "rate": null
+    },
+    {
+      "slug": "unleash-so",
+      "name": "Unleash",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://www.unleash.so",
+      "pricingUrl": "https://www.unleash.so",
+      "rate": null
+    },
+    {
+      "slug": "panviva",
+      "name": "Upland Panviva",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://uplandsoftware.com/panviva/",
+      "pricingUrl": "https://uplandsoftware.com/panviva/",
+      "rate": null
+    },
+    {
+      "slug": "verint-km",
+      "name": "Verint Knowledge",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://www.verint.com",
+      "pricingUrl": "https://www.verint.com",
+      "rate": null
+    },
+    {
+      "slug": "vks-app",
+      "name": "VKS",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://vksapp.com",
+      "pricingUrl": "https://vksapp.com",
+      "rate": null
+    },
+    {
+      "slug": "pendo-adopt",
+      "name": "WalkMe",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.walkme.com",
+      "pricingUrl": "https://www.walkme.com",
+      "rate": null
+    },
+    {
+      "slug": "whatfix",
+      "name": "Whatfix",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://whatfix.com",
+      "pricingUrl": "https://whatfix.com",
+      "rate": null
+    },
+    {
+      "slug": "stepshot-alt",
+      "name": "Wizardshot",
+      "cat": "sop-playbooks",
+      "model": "quote",
+      "desc": "Structured SOP playbook and process capture tool.",
+      "url": "https://www.wizardshot.com",
+      "pricingUrl": "https://www.wizardshot.com",
+      "rate": null
+    },
+    {
+      "slug": "workvivo",
+      "name": "Workvivo",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.workvivo.com",
+      "pricingUrl": "https://www.workvivo.com",
+      "rate": null
+    },
+    {
+      "slug": "yext",
+      "name": "Yext",
+      "cat": "enterprise-search",
+      "model": "quote",
+      "desc": "Enterprise workplace search and internal AI answers.",
+      "url": "https://www.yext.com",
+      "pricingUrl": "https://www.yext.com",
+      "rate": null
+    },
+    {
+      "slug": "youneedawiki",
+      "name": "YouNeedAWiki",
+      "cat": "internal-wiki",
+      "model": "quote",
+      "desc": "Collaborative internal wiki and team docs workspace.",
+      "url": "https://youneedawiki.com",
+      "pricingUrl": "https://youneedawiki.com",
+      "rate": null
+    },
+    {
+      "slug": "youtrack-kb",
+      "name": "YouTrack Knowledge Base",
+      "cat": "internal-wiki",
+      "model": "quote",
+      "desc": "Collaborative internal wiki and team docs workspace.",
+      "url": "https://www.jetbrains.com/youtrack/",
+      "pricingUrl": "https://www.jetbrains.com/youtrack/",
+      "rate": null
+    },
+    {
+      "slug": "zendesk-guide",
+      "name": "Zendesk Guide",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://www.zendesk.com/service/help-center/",
+      "pricingUrl": "https://www.zendesk.com/service/help-center/",
+      "rate": null
+    },
+    {
+      "slug": "zoho-connect",
+      "name": "Zoho Connect",
+      "cat": "employee-intranet",
+      "model": "quote",
+      "desc": "Employee intranet, comms, and frontline hub platform.",
+      "url": "https://www.zoho.com/connect/",
+      "pricingUrl": "https://www.zoho.com/connect/",
+      "rate": null
+    },
+    {
+      "slug": "zoho-desk-kb",
+      "name": "Zoho Desk KB",
+      "cat": "knowledge-base",
+      "model": "quote",
+      "desc": "Searchable knowledge base and help center software.",
+      "url": "https://www.zoho.com/desk/",
+      "pricingUrl": "https://www.zoho.com/desk/",
+      "rate": null
+    }
+  ]
+}

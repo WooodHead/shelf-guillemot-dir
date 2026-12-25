@@ -1,0 +1,377 @@
+{
+  "slug": "open-source-wiki-and-kb-audit-2026",
+  "title": "2026 Open-Source Wiki & Knowledge Base SPDX Audit",
+  "subtitle": "Complete audit of all 13 clean-SPDX self-hosted repositories (349,458 combined stars), archived status flags, and 5 excluded NOASSERTION projects.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing and SPDX license reference verified on 2026-12-25 only; NOT HR legal advice, policy compliance sign-off, or information-security certification. Verify license terms, copyleft obligations, and hosting requirements with qualified legal counsel before commercial deployment.",
+  "sections": [
+    {
+      "heading": "Audit Summary: 13 Included Repositories, 349,458 Combined Stars",
+      "paragraphs": [
+        "ShelfGuillemot audits open-source wiki and knowledge-base candidates against GitHub's automated SPDX license field before adding them to the 180-platform directory. On 2026-12-25, exactly 13 repositories returned a single clean SPDX identifier and were included in the catalog.",
+        "Together, those 13 clean-SPDX repositories total exactly 349,458 GitHub stars. Of the 13 included repositories, 12 are active non-archived projects (346,536 stars, all pushed between 2026-12-22 and 2026-12-25) and 1 is archived: TriliumNext/Notes (2,922 stars, last pushed 2025-06-24)."
+      ],
+      "bullets": [
+        "Catalog placement: 9 clean-SPDX projects sit in internal-wiki and 4 sit in knowledge-base (0 in sop-playbooks, employee-intranet, or enterprise-search).",
+        "Excluded NOASSERTION set: 5 high-visibility repositories (172,887 combined stars) returned NOASSERTION and are excluded from the main directory and from the 349,458 star total.",
+        "Self-hosted cost note: License cost is $0 across all 13 included repositories, but real total cost of ownership includes hosting, backups, upgrades, authentication setup, and internal security review."
+      ]
+    },
+    {
+      "heading": "All 13 Clean-SPDX Repositories Included in ShelfGuillemot",
+      "paragraphs": [
+        "Every included repository is listed verbatim below, ordered by verified GitHub star count as of 2026-12-25. TriliumNext/Notes is retained for historical reference with an explicit [ARCHIVED] flag."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Product Name",
+          "Category",
+          "SPDX License",
+          "Stars",
+          "Last Pushed",
+          "Status"
+        ],
+        "rows": [
+          [
+            "AppFlowy-IO/AppFlowy",
+            "AppFlowy",
+            "internal-wiki",
+            "AGPL-3.0",
+            "80,882",
+            "2026-12-23",
+            "Active"
+          ],
+          [
+            "usememos/memos",
+            "Memos",
+            "knowledge-base",
+            "MIT",
+            "65,291",
+            "2026-12-25",
+            "Active"
+          ],
+          [
+            "siyuan-note/siyuan",
+            "SiYuan",
+            "internal-wiki",
+            "AGPL-3.0",
+            "47,829",
+            "2026-12-25",
+            "Active"
+          ],
+          [
+            "logseq/logseq",
+            "Logseq",
+            "internal-wiki",
+            "AGPL-3.0",
+            "46,057",
+            "2026-12-25",
+            "Active"
+          ],
+          [
+            "requarks/wiki",
+            "Wiki.js",
+            "internal-wiki",
+            "AGPL-3.0",
+            "29,535",
+            "2026-12-25",
+            "Active"
+          ],
+          [
+            "docmost/docmost",
+            "Docmost",
+            "internal-wiki",
+            "AGPL-3.0",
+            "22,739",
+            "2026-12-24",
+            "Active"
+          ],
+          [
+            "BookStackApp/BookStack",
+            "BookStack",
+            "internal-wiki",
+            "MIT",
+            "19,186",
+            "2026-12-25",
+            "Active (note: GitHub description reads NOW MANAGED ON CODEBERG)"
+          ],
+          [
+            "gollum/gollum",
+            "Gollum",
+            "knowledge-base",
+            "MIT",
+            "14,358",
+            "2026-12-24",
+            "Active"
+          ],
+          [
+            "hedgedoc/hedgedoc",
+            "HedgeDoc",
+            "internal-wiki",
+            "AGPL-3.0",
+            "7,633",
+            "2026-12-23",
+            "Active"
+          ],
+          [
+            "silverbulletmd/silverbullet",
+            "SilverBullet",
+            "knowledge-base",
+            "MIT",
+            "6,892",
+            "2026-12-22",
+            "Active"
+          ],
+          [
+            "dokuwiki/dokuwiki",
+            "DokuWiki",
+            "internal-wiki",
+            "GPL-2.0",
+            "4,775",
+            "2026-12-23",
+            "Active"
+          ],
+          [
+            "TriliumNext/Notes",
+            "TriliumNext Notes",
+            "knowledge-base",
+            "AGPL-3.0",
+            "2,922",
+            "2025-06-24",
+            "[ARCHIVED]"
+          ],
+          [
+            "xwiki/xwiki-platform",
+            "XWiki",
+            "internal-wiki",
+            "LGPL-2.1",
+            "1,359",
+            "2026-12-25",
+            "Active"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "SPDX License Distribution Across the 349,458-Star Catalog Set",
+      "paragraphs": [
+        "Network copyleft dominates modern collaborative self-hosted wikis: AGPL-3.0 covers more than two-thirds of combined stars in the catalog set, while permissive MIT accounts for four lightweight or book-structured tools."
+      ],
+      "table": {
+        "headers": [
+          "SPDX Identifier",
+          "Repositories",
+          "Active / Archived",
+          "Combined Stars",
+          "Share of 349,458"
+        ],
+        "rows": [
+          [
+            "AGPL-3.0",
+            "7 (AppFlowy, SiYuan, Logseq, Wiki.js, Docmost, HedgeDoc, TriliumNext Notes)",
+            "6 active, 1 archived",
+            "237,597",
+            "68.0%"
+          ],
+          [
+            "MIT",
+            "4 (Memos, BookStack, Gollum, SilverBullet)",
+            "4 active, 0 archived",
+            "105,727",
+            "30.3%"
+          ],
+          [
+            "GPL-2.0",
+            "1 (DokuWiki)",
+            "1 active, 0 archived",
+            "4,775",
+            "1.4%"
+          ],
+          [
+            "LGPL-2.1",
+            "1 (XWiki)",
+            "1 active, 0 archived",
+            "1,359",
+            "0.4%"
+          ],
+          [
+            "Total",
+            "13 clean-SPDX repositories",
+            "12 active, 1 archived",
+            "349,458",
+            "100% (shares rounded)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5 Excluded NOASSERTION Repositories (Not in Main Catalog)",
+      "paragraphs": [
+        "Five prominent repositories were checked during the same 2026-12-25 audit and returned NOASSERTION from GitHub's automated SPDX license detector. They are excluded from the 180-platform main catalog and excluded from the 349,458 combined star total."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Detected SPDX",
+          "Stars",
+          "Last Pushed",
+          "Catalog Decision"
+        ],
+        "rows": [
+          [
+            "toeverything/AFFiNE",
+            "NOASSERTION",
+            "83,291",
+            "2026-12-25",
+            "Excluded — requires manual license review"
+          ],
+          [
+            "outline/outline",
+            "NOASSERTION",
+            "41,679",
+            "2026-12-25",
+            "Excluded — requires manual license review"
+          ],
+          [
+            "onyx-dot-app/onyx",
+            "NOASSERTION",
+            "33,923",
+            "2026-12-25",
+            "Excluded — requires manual license review"
+          ],
+          [
+            "TiddlyWiki/TiddlyWiki5",
+            "NOASSERTION",
+            "8,722",
+            "2026-12-25",
+            "Excluded — requires manual license review"
+          ],
+          [
+            "wikimedia/mediawiki",
+            "NOASSERTION",
+            "5,272",
+            "2026-12-25",
+            "Excluded — requires manual license review"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Why NOASSERTION Projects Are Excluded from the Directory",
+      "paragraphs": [
+        "Automated SPDX classification returns NOASSERTION whenever a repository's LICENSE file does not cleanly match a single standard SPDX template—for example, custom wording, combined or multi-directory terms, modified clauses, or non-standard notices. Excluding these five repositories protects directory consistency so that every entry labeled open-source in ShelfGuillemot carries one unambiguous SPDX identifier.",
+        "Exclusion does not mean a project is abandoned, unsafe, or prohibited for internal use. All five excluded repositories recorded pushes on 2026-12-25 and represent 172,887 combined stars. Teams considering any of them should inspect the upstream LICENSE files directly with legal counsel instead of relying on an automated badge."
+      ]
+    },
+    {
+      "heading": "Practical Shortlisting Notes for Self-Hosted Teams",
+      "paragraphs": [
+        "Selecting an open-source wiki depends equally on license obligations, maintenance status, and operational stack."
+      ],
+      "bullets": [
+        "Permissive internal deployment or modification: review the 4 MIT repositories (usememos/memos, BookStackApp/BookStack, gollum/gollum, silverbulletmd/silverbullet). Note that BookStackApp/BookStack's GitHub description flags that upstream management moved to Codeberg, so monitor upstream release mirrors closely.",
+        "Network-copyleft collaborative workspaces: AGPL-3.0 covers AppFlowy-IO/AppFlowy, siyuan-note/siyuan, logseq/logseq, requarks/wiki, docmost/docmost, and hedgedoc/hedgedoc. Internal use is common, while modified SaaS redistribution requires careful AGPL-3.0 review.",
+        "Classic wiki engines: dokuwiki/dokuwiki (GPL-2.0) and xwiki/xwiki-platform (LGPL-2.1) both recorded pushes in late December 2026.",
+        "Avoid greenfield adoption of archived code: TriliumNext/Notes is marked [ARCHIVED] with a last push of 2025-06-24; plan migrations or active alternatives before standardizing teams on it.",
+        "Verify security hardening separately: ShelfGuillemot tracks SPDX tags, stars, and push dates—not penetration tests, backup SLAs, or SOC 2 certifications."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the exact combined star count of ShelfGuillemot's clean-SPDX repositories?",
+      "a": "Exactly 349,458 stars across all 13 clean-SPDX repositories as of 2026-12-25: 346,536 stars across 12 active non-archived projects plus 2,922 stars for archived TriliumNext/Notes."
+    },
+    {
+      "q": "Why is TriliumNext/Notes included even though it is archived?",
+      "a": "It still returned a clean AGPL-3.0 SPDX license and remains part of the 13-repository audit set, explicitly labeled [ARCHIVED] with its last push date of 2025-06-24 so buyers immediately spot maintenance status before evaluating it."
+    },
+    {
+      "q": "Are toeverything/AFFiNE, outline/outline, onyx-dot-app/onyx, TiddlyWiki/TiddlyWiki5, or wikimedia/mediawiki counted in the 349,458 stars?",
+      "a": "No. Those 5 repositories returned NOASSERTION (combined 172,887 stars) and are strictly excluded from both the 180-platform directory and the 349,458 star sum."
+    },
+    {
+      "q": "Does BookStackApp/BookStack have a special maintenance note?",
+      "a": "Yes. While BookStackApp/BookStack shows MIT SPDX, 19,186 stars, and a push date of 2026-12-25, its GitHub description explicitly states NOW MANAGED ON CODEBERG. Teams should verify official release channels before pinning updates."
+    },
+    {
+      "q": "Does a clean SPDX badge replace legal review for commercial self-hosting?",
+      "a": "No. An SPDX tag confirms automated license detection on GitHub only. Organizations modifying, embedding, or externally hosting AGPL-3.0, GPL-2.0, or LGPL-2.1 software should consult legal counsel on exact redistribution and source-disclosure obligations."
+    }
+  ],
+  "sources": [
+    {
+      "label": "AppFlowy-IO/AppFlowy",
+      "url": "https://github.com/AppFlowy-IO/AppFlowy"
+    },
+    {
+      "label": "usememos/memos",
+      "url": "https://github.com/usememos/memos"
+    },
+    {
+      "label": "siyuan-note/siyuan",
+      "url": "https://github.com/siyuan-note/siyuan"
+    },
+    {
+      "label": "logseq/logseq",
+      "url": "https://github.com/logseq/logseq"
+    },
+    {
+      "label": "requarks/wiki (Wiki.js)",
+      "url": "https://github.com/requarks/wiki"
+    },
+    {
+      "label": "docmost/docmost",
+      "url": "https://github.com/docmost/docmost"
+    },
+    {
+      "label": "BookStackApp/BookStack",
+      "url": "https://github.com/BookStackApp/BookStack"
+    },
+    {
+      "label": "gollum/gollum",
+      "url": "https://github.com/gollum/gollum"
+    },
+    {
+      "label": "hedgedoc/hedgedoc",
+      "url": "https://github.com/hedgedoc/hedgedoc"
+    },
+    {
+      "label": "silverbulletmd/silverbullet",
+      "url": "https://github.com/silverbulletmd/silverbullet"
+    },
+    {
+      "label": "dokuwiki/dokuwiki",
+      "url": "https://github.com/dokuwiki/dokuwiki"
+    },
+    {
+      "label": "TriliumNext/Notes [ARCHIVED]",
+      "url": "https://github.com/TriliumNext/Notes"
+    },
+    {
+      "label": "xwiki/xwiki-platform",
+      "url": "https://github.com/xwiki/xwiki-platform"
+    },
+    {
+      "label": "toeverything/AFFiNE (Excluded NOASSERTION)",
+      "url": "https://github.com/toeverything/AFFiNE"
+    },
+    {
+      "label": "outline/outline (Excluded NOASSERTION)",
+      "url": "https://github.com/outline/outline"
+    },
+    {
+      "label": "onyx-dot-app/onyx (Excluded NOASSERTION)",
+      "url": "https://github.com/onyx-dot-app/onyx"
+    },
+    {
+      "label": "TiddlyWiki/TiddlyWiki5 (Excluded NOASSERTION)",
+      "url": "https://github.com/TiddlyWiki/TiddlyWiki5"
+    },
+    {
+      "label": "wikimedia/mediawiki (Excluded NOASSERTION)",
+      "url": "https://github.com/wikimedia/mediawiki"
+    }
+  ]
+}

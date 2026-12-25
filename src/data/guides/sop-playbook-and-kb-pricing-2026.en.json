@@ -1,0 +1,159 @@
+{
+  "slug": "sop-playbook-and-kb-pricing-2026",
+  "title": "SOP, Playbook & Knowledge Base Pricing Guide (2026): Seat Math & Minimum Commitments",
+  "subtitle": "Verified 2026 USD rate cards across 15 SOP and knowledge-base platforms, highlighting per-author licensing, annual floors, and 25/100/300-user costs.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only; not HR legal advice, policy compliance sign-off, or information-security certification.",
+  "sections": [
+    {
+      "heading": "1. Market Scope & Four Distinct Pricing Models",
+      "paragraphs": [
+        "As of 2026-12-25, the ShelfGuillemot catalog covers 180 platforms across five knowledge categories, including 36 in sop-playbooks and 40 in knowledge-base (76 combined). Across all 180 entries, 32 SaaS tools publish live USD rate cards, 13 open-source repositories carry verified clean SPDX licenses, and 135 vendors remain quote-only. Fifteen of those 32 live SaaS rate cards fall inside sop-playbooks (6 tools) and knowledge-base (9 tools).",
+        "Operations Managers and HR/Enablement leads often lump SOP builders and knowledge bases into one software budget, yet their billing mechanics behave very differently. Across the 15 verified tools below, vendors use four distinct models: all-staff per-member pricing, per-author or per-creator pricing, flat-tier bundles (sometimes with extra-member fees), and per-workspace flat pricing."
+      ],
+      "table": {
+        "headers": ["Platform", "Category", "Pricing Model", "Annual Rate", "Monthly Rate", "Minimums, Brackets & Add-Ons"],
+        "rows": [
+          ["Trainual", "SOP / Playbooks", "Per member", "$5/user/mo (Core)", "$5/user/mo", "$3,000/yr minimum commitment (50-seat floor)"],
+          ["Scribe", "SOP / Playbooks", "Per member", "$13/seat/mo (Pro Team)", "$17/seat/mo", "Pro Personal $25/seat/mo annual ($35 monthly)"],
+          ["Tango", "SOP / Playbooks", "Per member (freemium)", "$22/user/mo (Pro)", "$30/user/mo", "Free $0; Pro 1–2 users baseline"],
+          ["Waybook", "SOP / Playbooks", "Flat tier", "$139/mo (Core)", "$175/mo", "+$3–$3.75/extra member; Pro $229/$289"],
+          ["Whale", "SOP / Playbooks", "Flat tier (freemium)", "$299/mo (Scale)", "$349/mo", "Free $0; +$29–$39/extra creator; Advance $599/mo"],
+          ["ScreenSteps", "SOP / Playbooks", "Flat tier", "$500/mo eq. ($6,000/yr)", "$500/mo eq.", "Higher published plan $9,000/yr ($750/mo eq.)"],
+          ["Tettra", "Knowledge Base", "Per member", "$8/user/mo (Basic)", "$8/user/mo", "10-user minimum seat baseline ($80/mo floor)"],
+          ["ProProfs KB", "Knowledge Base", "Per author", "$49/author/mo (Business)", "$59/author/mo", "Business $588/author/yr; AI plan $69/author/mo ($828/yr)"],
+          ["Helpjuice", "Knowledge Base", "Flat tier", "$249/mo (30 users)", "$249/mo", "$449/mo (100 users); $799/mo (unlimited users)"],
+          ["Archbee", "Knowledge Base", "Flat tier (freemium)", "$49/mo (Growing)", "$59/mo", "Free $0; Scaling $199/mo; +$5–$16/extra member; AI add-ons $49–$79"],
+          ["HelpDocs", "Knowledge Base", "Flat tier", "$125/mo (Start)", "$150/mo", "Build $350/mo; Grow $600/mo"],
+          ["HelpCrunch KB", "Knowledge Base", "Flat tier", "$9.60/mo (Basic)", "$12–$15/mo", "Pro $16/$20/$25; Unlimited $396/$496/$620"],
+          ["KnowledgeOwl", "Knowledge Base", "Flat tier", "$100/mo (Standard)", "$100/mo", "Flat team entry tier"],
+          ["Klutch", "Knowledge Base", "Flat tier (freemium)", "$5/mo (Pro)", "$5/mo", "Free $0; paid tiers start from $5/mo"],
+          ["Kipwise", "Knowledge Base", "Per workspace", "$29/workspace/mo", "$29/workspace/mo", "Flat workspace model; includes $5 AI credit"]
+        ]
+      }
+    },
+    {
+      "heading": "2. 25-Seat, 100-Seat & 300-Seat Annual Budget Math",
+      "paragraphs": [
+        "Only six of the 15 verified platforms allow exact headcount calculations at 25, 100, and 300 users without assuming unverified seat caps: Helpjuice (published 30/100/unlimited user brackets), Tettra, Trainual, Scribe, Tango, and ProProfs KB (shown across Business and AI tiers if every user is counted as an author). All remaining flat-tier and per-workspace plans appear in Section 4 so we do not invent included member counts.",
+        "Notice how sharply the cost curve flips between 25 and 300 seats. At 25 seats, Tettra Basic ($2,400/yr) beats Helpjuice's 30-user tier ($2,988/yr) and Trainual's $3,000/yr minimum commitment. By 100 seats, Helpjuice ($5,388/yr) undercuts Trainual ($6,000/yr), Tettra ($9,600/yr), Scribe Pro Team ($15,600/yr), and Tango Pro ($26,400/yr). At 300 seats, Helpjuice Unlimited ($9,588/yr, or $2.66/user/mo effective) cuts annual spend to roughly half of Trainual ($18,000/yr) and roughly one-third of Tettra ($28,800/yr)."
+      ],
+      "table": {
+        "headers": ["Platform & Tier", "Billing Basis", "25 Users / yr", "100 Users / yr", "300 Users / yr", "Critical Pricing Rule"],
+        "rows": [
+          ["Helpjuice", "Fixed user bracket", "$2,988 ($249/mo)", "$5,388 ($449/mo)", "$9,588 ($799/mo)", "30 users / 100 users / Unlimited"],
+          ["Tettra Basic", "$8/user/mo", "$2,400 ($200/mo)", "$9,600 ($800/mo)", "$28,800 ($2,400/mo)", "10-user min baseline ($960/yr floor)"],
+          ["Trainual Core", "$5/user/mo annual", "$3,000* ($250/mo)", "$6,000 ($500/mo)", "$18,000 ($1,500/mo)", "*$3,000/yr minimum commitment applies"],
+          ["Scribe Pro Team", "$13/seat/mo annual", "$3,900 ($325/mo)", "$15,600 ($1,300/mo)", "$46,800 ($3,900/mo)", "Monthly billing is $17/seat/mo"],
+          ["Tango Pro", "$22/user/mo annual", "$6,600 ($550/mo)", "$26,400 ($2,200/mo)", "$79,200 ($6,600/mo)", "Monthly billing is $30/user/mo"],
+          ["ProProfs KB Business", "$49/author/mo annual", "$14,700 (if all authors)", "$58,800 (if all authors)", "$176,400 (if all authors)", "Billed per author, not per reader"],
+          ["ProProfs KB AI", "$69/author/mo annual", "$20,700 (if all authors)", "$82,800 (if all authors)", "$248,400 (if all authors)", "Billed per author, not per reader"]
+        ]
+      },
+      "bullets": [
+        "Trainual floor check (*): 25 users × $5 × 12 equals $1,500/yr, which sits below Trainual's $3,000/yr minimum commitment. A 25-seat buyer therefore pays $3,000/yr ($10.00/user/mo effective); linear $5/user/mo pricing kicks in at 50 users.",
+        "Helpjuice effective unit cost: $9.96/user/mo at 25 users ($8.30 at full 30), $4.49/user/mo at 100 users, and $2.66/user/mo at 300 users on the Unlimited tier."
+      ]
+    },
+    {
+      "heading": "3. Author-Only vs. All-Staff Licensing: Avoiding 5× Overspend",
+      "paragraphs": [
+        "A common RFP mistake is multiplying an author-priced or capture-focused tool across the entire employee directory. ProProfs KB explicitly charges per author ($49 Business / $69 AI), while SOP capture tools such as Scribe and Tango are often provisioned to the smaller group of process owners creating step-by-step guides rather than every reader.",
+        "The table below compares licensing 5 or 15 creators versus buying 100 full seats on annual billing. Before committing to a creator-only budget on Scribe or Tango, verify view-only sharing limits and permissions directly with each vendor so employees can actually read captured SOPs without triggering unexpected upgrades."
+      ],
+      "table": {
+        "headers": ["Plan", "Annual Unit Rate", "5 Creators / yr", "15 Creators / yr", "100 All-Staff / yr", "Savings (15 vs. 100)"],
+        "rows": [
+          ["Scribe Pro Team", "$13/seat/mo", "$780", "$2,340", "$15,600", "$13,260/yr"],
+          ["Scribe Pro Personal", "$25/seat/mo", "$1,500", "$4,500", "$30,000", "$25,500/yr"],
+          ["Tango Pro", "$22/user/mo", "$1,320", "$3,960", "$26,400", "$22,440/yr"],
+          ["ProProfs KB Business", "$49/author/mo", "$2,940", "$8,820", "$58,800", "$49,980/yr"],
+          ["ProProfs KB AI", "$69/author/mo", "$4,140", "$12,420", "$82,800", "$70,380/yr"]
+        ]
+      },
+      "bullets": [
+        "Whale follows a hybrid pattern: Scale starts at $299/mo annual ($3,588/yr) and adds $29–$39 per extra creator, making creator headcount the main budget swing factor.",
+        "ProProfs KB Business versus AI: upgrading from Business ($588/author/yr) to AI ($828/author/yr) adds $240/author/yr ($1,200/yr for 5 authors; $3,600/yr for 15 authors)."
+      ]
+    },
+    {
+      "heading": "4. Flat-Tier, Workspace & High-Floor Platforms",
+      "paragraphs": [
+        "Nine verified tools charge flat base fees or per-workspace fees without publishing universal 25/100/300-user totals in our summary rate cards. Treat the figures below as verified entry floors and ask each vendor for the exact included seat count, extra-member fees, and AI add-on limits before finalizing a shortlist."
+      ],
+      "table": {
+        "headers": ["Platform", "Base Annual Total", "Higher Published Tiers", "Published Expansion / Add-On Fees", "What to Verify in RFP"],
+        "rows": [
+          ["Klutch", "$60/yr ($5/mo)", "Free $0 tier available", "None listed in summary card", "Included seats & feature limits"],
+          ["HelpCrunch KB", "$115.20/yr ($9.60/mo)", "Pro $16/$20/$25; Unlimited $396/$496/$620", "Multi-tier billing options", "Exact billing period per Pro/Unlimited tier"],
+          ["Kipwise", "$348/yr ($29/ws/mo)", "Per-workspace model", "Includes $5 AI credit", "Whether multiple departments need extra workspaces"],
+          ["Archbee", "$588/yr ($49/mo)", "Scaling $199/mo ($2,388/yr)", "+$5–$16/extra member; AI add-ons $49–$79/mo", "Base member count & whether AI is required"],
+          ["KnowledgeOwl", "$1,200/yr ($100/mo)", "Starts from $100/mo flat team tier", "None listed in summary card", "Author/reader caps & storage limits"],
+          ["HelpDocs", "$1,500/yr ($125/mo)", "Build $350/mo ($4,200/yr); Grow $600/mo ($7,200/yr)", "None listed in summary card", "Article, traffic, or seat triggers for Build/Grow"],
+          ["Waybook", "$1,668/yr ($139/mo)", "Pro $229/mo annual ($2,748/yr)", "+$3–$3.75/extra member", "Included members in Core vs. Pro"],
+          ["Whale", "$3,588/yr ($299/mo)", "Advance $599/mo ($7,188/yr eq.)", "+$29–$39/extra creator", "Included creators & viewer permissions"],
+          ["ScreenSteps", "$6,000/yr ($500/mo eq.)", "Higher plan $9,000/yr ($750/mo eq.)", "None listed in summary card", "Exact user/author limits & onboarding scope"]
+        ]
+      }
+    },
+    {
+      "heading": "5. Minimum Commitments & Annual vs. Monthly Savings",
+      "paragraphs": [
+        "Headline per-user prices rarely tell the full cash story. Two tools carry explicit entry floors (Trainual's $3,000/yr minimum commitment and Tettra's 10-user / $80/mo minimum), and several SOP tools reward annual commitments with discounts above 20%."
+      ],
+      "bullets": [
+        "Scribe Pro Team: $13/seat/mo annual vs. $17 monthly saves 23.5% ($1,200/yr at 25 seats, $4,800/yr at 100 seats, $14,400/yr at 300 seats).",
+        "Tango Pro: $22/user/mo annual vs. $30 monthly saves 26.7% ($2,400/yr at 25 seats, $9,600/yr at 100 seats, $28,800/yr at 300 seats).",
+        "ProProfs KB Business: $49/author/mo annual vs. $59 monthly saves $120/author/yr (16.9%).",
+        "Flat-tier annual vs. monthly base savings: Waybook Core saves $432/yr ($1,668 vs. $2,100) and Pro saves $720/yr ($2,748 vs. $3,468); Whale Scale saves $600/yr ($3,588 vs. $4,188); HelpDocs Start saves $300/yr ($1,500 vs. $1,800); Archbee Growing saves $120/yr ($588 vs. $708)."
+      ]
+    },
+    {
+      "heading": "6. Practical Procurement Playbook by Buyer Role",
+      "paragraphs": [
+        "Use the shortlist patterns below to match pricing structure to your team's real workflow before inviting quote-only vendors into a multi-week RFP."
+      ],
+      "bullets": [
+        "HR & Enablement (onboarding & recurring training): start with Trainual ($3,000/yr min at 25–50 users; $6,000/yr at 100) and Waybook Core ($1,668/yr base plus extra-member fees). Compare against ScreenSteps ($6,000/yr or $9,000/yr) if you operate a large support or frontline floor.",
+        "Operations Managers (step-by-step SOP capture): keep Scribe Pro Team ($13/seat/mo) and Tango Pro ($22/user/mo) scoped to active SOP authors, then verify how non-licensed staff consume published guides.",
+        "IT & Support Directors (searchable internal/external KB): Helpjuice offers the clearest fixed-tier ladder ($2,988 / $5,388 / $9,588 per year across 30, 100, and unlimited users). Smaller documentation teams can benchmark Tettra Basic ($8/user/mo, min 10), KnowledgeOwl ($100/mo), Archbee ($49/$199/mo + AI add-ons), or HelpDocs ($125/$350/$600/mo).",
+        "Procurement Leads (RFP discipline): request written answers on (1) creator vs. reader billing, (2) annual minimum commitments and proration, (3) AI add-on overages such as Archbee's $49–$79/mo or Kipwise's $5 AI credit, and (4) bulk export formats before signing multi-year terms. Remember that 135 of 180 platforms across ShelfGuillemot are quote-only, so bring these verified benchmarks into any enterprise negotiation."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does a 25-person company pay $3,000/yr for Trainual instead of $1,500/yr at $5/user/mo?",
+      "a": "Trainual starts at $5/user/mo billed annually but enforces a $3,000/yr minimum commitment. Multiplying 25 users × $5 × 12 equals $1,500/yr, which is below the floor, so the team pays $3,000/yr ($250/mo, or $10.00/user/mo effective). The $5/user/mo unit rate matches total annual spend starting at 50 users."
+    },
+    {
+      "q": "Which knowledge base offers the clearest fixed-tier budget scaling from 25 to 300 users?",
+      "a": "Helpjuice publishes exact user ceilings on its flat tiers: $249/mo ($2,988/yr) for 30 users, $449/mo ($5,388/yr) for 100 users, and $799/mo ($9,588/yr) for unlimited users. That drops effective per-user cost from $9.96/mo at 25 users to $4.49/mo at 100 and $2.66/mo at 300."
+    },
+    {
+      "q": "How do Scribe and Tango compare on annual cost for SOP documentation teams?",
+      "a": "On annual billing, Scribe Pro Team is $13/seat/mo ($156/seat/yr) versus Tango Pro at $22/user/mo ($264/user/yr). For 15 creators, Scribe costs $2,340/yr while Tango costs $3,960/yr (a $1,620/yr difference). On monthly billing, Scribe Pro Team is $17/seat/mo and Tango Pro is $30/user/mo. Both also sell or list separate options (Scribe Pro Personal at $25/seat/mo annual; Tango Free $0), so check reader-sharing limits before sizing."
+    },
+    {
+      "q": "When should a team choose a flat-tier or per-workspace KB over a per-author tool?",
+      "a": "If dozens of department managers update documentation regularly, per-author fees add up rapidly (for example, 15 authors on ProProfs KB Business cost $8,820/yr, and 100 authors cost $58,800/yr). A flat-tier plan like Helpjuice ($5,388/yr for 100 users), KnowledgeOwl ($1,200/yr entry), or a per-workspace option like Kipwise ($348/workspace/yr) can hold costs much flatter—provided its included seat caps match your org chart."
+    }
+  ],
+  "sources": [
+    { "label": "Trainual Official Pricing", "url": "https://trainual.com/pricing" },
+    { "label": "Scribe Official Pricing", "url": "https://scribehow.com/pricing" },
+    { "label": "Tango Official Pricing", "url": "https://www.tango.us/pricing" },
+    { "label": "Waybook Official Pricing", "url": "https://www.waybook.com/pricing" },
+    { "label": "Whale Official Pricing", "url": "https://usewhale.io/pricing" },
+    { "label": "ScreenSteps Official Pricing", "url": "https://www.screensteps.com/pricing" },
+    { "label": "Tettra Official Pricing", "url": "https://tettra.com/pricing/" },
+    { "label": "ProProfs Knowledge Base Official Pricing", "url": "https://www.proprofs.com/knowledgebase/pricing/" },
+    { "label": "Helpjuice Official Pricing", "url": "https://helpjuice.com/pricing" },
+    { "label": "Archbee Official Pricing", "url": "https://www.archbee.com/pricing" },
+    { "label": "HelpDocs Official Pricing", "url": "https://www.helpdocs.io/pricing" },
+    { "label": "HelpCrunch KB Official Pricing", "url": "https://helpcrunch.com/pricing.html" },
+    { "label": "KnowledgeOwl Official Pricing", "url": "https://www.knowledgeowl.com/pricing" },
+    { "label": "Klutch Official Pricing", "url": "https://klutch.app/pricing" },
+    { "label": "Kipwise Official Pricing", "url": "https://kipwise.com/pricing" }
+  ]
+}

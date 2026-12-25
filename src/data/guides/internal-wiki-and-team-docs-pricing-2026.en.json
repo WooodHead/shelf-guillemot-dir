@@ -1,0 +1,177 @@
+{
+  "slug": "internal-wiki-and-team-docs-pricing-2026",
+  "title": "Internal Wiki & Team Docs Pricing Guide (2026): 25, 100 & 300-Seat Benchmarks",
+  "subtitle": "Verified 2026 USD rate cards across 11 hosted team-wiki tools, annual vs. monthly billing gaps, add-on triggers, and active open-source alternatives.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only; not HR legal advice, policy compliance sign-off, or information-security certification.",
+  "sections": [
+    {
+      "heading": "1. 2026 Internal Wiki Market Overview & Pricing Models",
+      "paragraphs": [
+        "Across the 180 platforms tracked in the ShelfGuillemot catalog on 2026-12-25, 37 sit in the internal-wiki category. Across all five categories combined (internal-wiki, sop-playbooks, knowledge-base, employee-intranet, and enterprise-search), 32 SaaS platforms publish live USD rate cards, 13 open-source repositories carry verified clean SPDX licenses, and 135 vendors remain quote-only.",
+        "Within internal wikis, 11 SaaS platforms publish verifiable 2026 pricing pages. Eight use per-member (per-seat) pricing where annual spend scales directly with headcount, and three use flat-tier pricing. Individual-focused tools such as Capacities and Heptabase appear on flat personal rates, so IT buyers should confirm multi-user billing terms before rolling them out company-wide.",
+        "Two benchmark clarifications matter immediately during budgeting. First, Confluence Standard ($5.78/user/mo annual) and Premium ($11.16/user/mo annual) reflect the verified 300-user volume tier rather than a flat rate for small teams. Second, Slite's live paid tiers are Basic ($10/user/mo annual) and Pro ($20/user/mo annual with 50 monthly credits per seat), with custom Enterprise contracts above that."
+      ],
+      "table": {
+        "headers": ["Platform", "Pricing Model", "Annual Entry Rate", "Monthly Entry Rate", "Other Verified Tiers & Key Notes"],
+        "rows": [
+          ["Craft", "Per member (freemium)", "$3.80/member/mo (Team)", "$4.75/member/mo (Team)", "Free $0; Plus $6/mo annual ($8 monthly); Team requires min 3 members"],
+          ["Obsidian (Sync)", "Per member (commercial)", "$4.00/user/mo (Sync)", "$5.00/user/mo (Sync)", "Publish add-on is $8/site/mo annual ($10 monthly), billed per site"],
+          ["Zoho Learn", "Per member (commercial)", "$4.00/user/mo", "$5.00/user/mo", "Example benchmark: $100/mo for 25 users"],
+          ["Confluence", "Per member (freemium)", "$5.78/user/mo (300-user tier)*", "$6.96/user/mo (300-user tier)*", "Free $0 (10 users); Premium $11.16/user/mo at 300-user tier; up to 17% annual discount"],
+          ["Notion", "Per member (freemium)", "$10.00/seat/mo (Plus)", "$12.00/seat/mo (Plus)", "Free $0; Business $20/seat/mo annual; Enterprise custom"],
+          ["Slite", "Per member (commercial)", "$10.00/user/mo (Basic)", "$12.00/user/mo (Basic)", "Pro $20/user/mo annual (50 monthly credits/seat); Enterprise custom"],
+          ["Fibery", "Per member (freemium)", "$12.00/user/mo (Standard)", "$14.00/user/mo (Standard)", "Free $0 (up to 10 users); Pro $20/user/mo; Enterprise $40/user/mo"],
+          ["Tana", "Per member (freemium)", "$15.00/member/mo (Pro)", "$18.00/member/mo (Pro)", "Free $0; Business from $30/member/mo"],
+          ["Papyrs", "Flat tier (commercial)", "$89/mo (Team Wiki)", "$99/mo (Team Wiki)", "Company Wiki $347/$386; Company Intranet $899/$999 (confirm seat caps)"],
+          ["Heptabase", "Flat tier (commercial)", "$8.99/mo (Pro)", "$11.99/mo (Pro)", "Premium $17.99/mo annual; Premium+ $53.99/mo annual (confirm team billing)"],
+          ["Capacities", "Flat tier (freemium)", "$9.99/mo (Pro)", "$11.99/mo (Pro)", "Free $0; Believer $12.49/mo annual (confirm team billing)"]
+        ]
+      },
+      "bullets": [
+        "Confluence note (*): verified $5.78 Standard and $11.16 Premium rates apply specifically to the 300-user pricing tier; smaller teams must check Atlassian's live volume calculator for 25- and 100-seat quotes.",
+        "Free-tier entry caps matter for pilot evaluations: Confluence and Fibery cap their Free plans at 10 users, while Notion, Craft, Tana, and Capacities also offer $0 entry tiers."
+      ]
+    },
+    {
+      "heading": "2. 25-Seat, 100-Seat, and 300-Seat Annual Budget Matrix",
+      "paragraphs": [
+        "Most mid-market IT Directors and Operations Managers budget internal documentation by headcount band: a 25-seat startup or department pilot, a 100-seat scaling company, or a 300-seat multi-department organization. The table below computes exact annual USD commitments on verified annual billing rates.",
+        "At 25 seats, annual wiki spending ranges from $1,140 (Craft Team) to $6,000 (Notion Business, Slite Pro, or Fibery Pro) and $12,000 (Fibery Enterprise). At 100 seats, the mainstream cluster of Notion Plus and Slite Basic sits at $12,000/yr, doubling to $24,000/yr on Notion Business or Slite Pro. At 300 seats, Confluence Standard ($20,808/yr at the verified 300-user tier) undercuts Notion Plus ($36,000/yr) and Slite Basic ($36,000/yr) by $15,192/yr, and Confluence Premium ($40,176/yr) undercuts Notion Business and Slite Pro ($72,000/yr) by $31,824/yr."
+      ],
+      "table": {
+        "headers": ["Platform & Tier", "Annual Unit Rate", "25 Seats / yr", "100 Seats / yr", "300 Seats / yr", "Key Budget Note"],
+        "rows": [
+          ["Craft Team", "$3.80/member/mo", "$1,140 ($95/mo)", "$4,560 ($380/mo)", "$13,680 ($1,140/mo)", "Min 3 members required"],
+          ["Obsidian Sync", "$4.00/user/mo", "$1,200 ($100/mo)", "$4,800 ($400/mo)", "$14,400 ($1,200/mo)", "Excludes Publish ($8/site/mo annual)"],
+          ["Zoho Learn", "$4.00/user/mo", "$1,200 ($100/mo)", "$4,800 ($400/mo)", "$14,400 ($1,200/mo)", "Verify current tier features"],
+          ["Confluence Standard*", "$5.78/user/mo (300-tier)", "Verify live tier*", "Verify live tier*", "$20,808 ($1,734/mo)", "300-user tier benchmark; Free up to 10"],
+          ["Confluence Premium*", "$11.16/user/mo (300-tier)", "Verify live tier*", "Verify live tier*", "$40,176 ($3,348/mo)", "300-user tier benchmark"],
+          ["Notion Plus", "$10.00/seat/mo", "$3,000 ($250/mo)", "$12,000 ($1,000/mo)", "$36,000 ($3,000/mo)", "Enterprise is custom quote"],
+          ["Slite Basic", "$10.00/user/mo", "$3,000 ($250/mo)", "$12,000 ($1,000/mo)", "$36,000 ($3,000/mo)", "Enterprise is custom quote"],
+          ["Fibery Standard", "$12.00/user/mo", "$3,600 ($300/mo)", "$14,400 ($1,200/mo)", "$43,200 ($3,600/mo)", "Free up to 10 users"],
+          ["Tana Pro", "$15.00/member/mo", "$4,500 ($375/mo)", "$18,000 ($1,500/mo)", "$54,000 ($4,500/mo)", "Business starts from $30/member/mo"],
+          ["Notion Business", "$20.00/seat/mo", "$6,000 ($500/mo)", "$24,000 ($2,000/mo)", "$72,000 ($6,000/mo)", "Common tier for growing orgs"],
+          ["Slite Pro", "$20.00/user/mo", "$6,000 ($500/mo)", "$24,000 ($2,000/mo)", "$72,000 ($6,000/mo)", "Includes 50 monthly credits/seat"],
+          ["Fibery Pro", "$20.00/user/mo", "$6,000 ($500/mo)", "$24,000 ($2,000/mo)", "$72,000 ($6,000/mo)", "Annual billing figure verified"],
+          ["Fibery Enterprise", "$40.00/user/mo", "$12,000 ($1,000/mo)", "$48,000 ($4,000/mo)", "$144,000 ($12,000/mo)", "Published list rate, not custom-only"]
+        ]
+      },
+      "bullets": [
+        "Slite Pro credit pool scaling: at 50 monthly credits per seat, 25 seats receive 1,250 credits/mo, 100 seats receive 5,000 credits/mo, and 300 seats receive 15,000 credits/mo.",
+        "Flat-tier alternative: Papyrs publishes annual flat tiers of $1,068/yr (Team Wiki, $89/mo), $4,164/yr (Company Wiki, $347/mo), and $10,788/yr (Company Intranet, $899/mo). Because exact seat caps are not published in this summary rate card, confirm user ceilings with Papyrs before choosing it over per-seat tools.",
+        "Confluence caveat (*): do not multiply $5.78 or $11.16 into 25- or 100-seat purchase orders without pulling Atlassian's live volume-tiered quote for that exact user count."
+      ]
+    },
+    {
+      "heading": "3. Annual vs. Monthly Billing Gaps & Non-Seat Add-Ons",
+      "paragraphs": [
+        "Paying month-to-month during a rollout preserves flexibility, but once headcount passes 100 seats the penalty adds up fast. Verified annual discounts range from roughly 14.3% (Fibery Standard) to 20% (Craft Team, Obsidian Sync, Zoho Learn), with Confluence offering up to 17% on annual billing.",
+        "Beyond billing cadence, buyers should track non-seat charges separately. Obsidian Publish bills $8/site/mo annual ($10/mo monthly) per published site rather than per employee. Slite Pro bundles 50 monthly credits per seat, which Operations and Support leaders should monitor if AI-assisted drafting or Q&A volume spikes. For flat-tier Papyrs plans, switching from monthly to annual saves $120/yr on Team Wiki, $468/yr on Company Wiki, and $1,200/yr on Company Intranet."
+      ],
+      "table": {
+        "headers": ["Plan", "Seat Count", "Annual Billing / yr", "Monthly Billing / yr", "Extra Cost on Monthly", "Annual Discount"],
+        "rows": [
+          ["Craft Team", "100 seats", "$4,560", "$5,700", "$1,140", "20.0%"],
+          ["Obsidian Sync", "100 seats", "$4,800", "$6,000", "$1,200", "20.0%"],
+          ["Zoho Learn", "100 seats", "$4,800", "$6,000", "$1,200", "20.0%"],
+          ["Notion Plus", "100 seats", "$12,000", "$14,400", "$2,400", "16.7%"],
+          ["Slite Basic", "100 seats", "$12,000", "$14,400", "$2,400", "16.7%"],
+          ["Fibery Standard", "100 seats", "$14,400", "$16,800", "$2,400", "14.3%"],
+          ["Tana Pro", "100 seats", "$18,000", "$21,600", "$3,600", "16.7%"],
+          ["Confluence Standard*", "300 seats", "$20,808", "$25,056", "$4,248", "~17.0%"],
+          ["Notion Plus", "300 seats", "$36,000", "$43,200", "$7,200", "16.7%"],
+          ["Slite Basic", "300 seats", "$36,000", "$43,200", "$7,200", "16.7%"],
+          ["Tana Pro", "300 seats", "$54,000", "$64,800", "$10,800", "16.7%"]
+        ]
+      },
+      "bullets": [
+        "Monthly billing works best for a 60-to-90-day pilot with 25 active testers before locking in a 100- or 300-seat annual contract.",
+        "If monthly rate cards are not publicly quoted for upper tiers (for example Notion Business, Slite Pro, Fibery Pro, and Confluence Premium at 300 seats), request both annual and monthly figures directly on the vendor order form."
+      ]
+    },
+    {
+      "heading": "4. Self-Hosted Clean-SPDX Open-Source Alternatives",
+      "paragraphs": [
+        "When hosted per-seat wiki budgets reach $20,000–$72,000/yr at 300 seats, Engineering Ops directors routinely benchmark self-hosted open-source tools. The ShelfGuillemot catalog tracks 13 repositories carrying verified clean SPDX licenses totaling exactly 349,458 GitHub stars as of 2026-12-25. Twelve of those 13 repositories are active (non-archived); TriliumNext Notes (2,922 stars, AGPL-3.0) was last pushed on 2025-06-24 and is archived.",
+        "Remember that $0 software license cost does not mean $0 total cost: self-hosting adds server infrastructure, upgrades, backups, and security maintenance work. Review SPDX license terms with internal legal counsel before modifying or redistributing any software, especially under AGPL-3.0 or GPL-2.0. This guide provides informational SPDX metadata only and is not legal advice.",
+        "Five widely discussed repositories are intentionally excluded from the ShelfGuillemot catalog because their GitHub license metadata reports NOASSERTION rather than a clean SPDX identifier: toeverything/AFFiNE (83,291 stars), outline/outline (41,679 stars), onyx-dot-app/onyx (33,923 stars), TiddlyWiki/TiddlyWiki5 (8,722 stars), and wikimedia/mediawiki (5,272 stars). Teams evaluating those projects should read each repository's custom license text directly with counsel."
+      ],
+      "table": {
+        "headers": ["Project", "Repository", "SPDX License", "Stars", "Last Pushed"],
+        "rows": [
+          ["AppFlowy", "AppFlowy-IO/AppFlowy", "AGPL-3.0", "80,882", "2026-12-23"],
+          ["Memos", "usememos/memos", "MIT", "65,291", "2026-12-25"],
+          ["SiYuan", "siyuan-note/siyuan", "AGPL-3.0", "47,829", "2026-12-25"],
+          ["Logseq", "logseq/logseq", "AGPL-3.0", "46,057", "2026-12-25"],
+          ["Wiki.js", "requarks/wiki", "AGPL-3.0", "29,535", "2026-12-25"],
+          ["Docmost", "docmost/docmost", "AGPL-3.0", "22,739", "2026-12-24"],
+          ["BookStack", "BookStackApp/BookStack", "MIT", "19,186", "2026-12-25"],
+          ["Gollum", "gollum/gollum", "MIT", "14,358", "2026-12-24"],
+          ["HedgeDoc", "hedgedoc/hedgedoc", "AGPL-3.0", "7,633", "2026-12-23"],
+          ["SilverBullet", "silverbulletmd/silverbullet", "MIT", "6,892", "2026-12-22"],
+          ["DokuWiki", "dokuwiki/dokuwiki", "GPL-2.0", "4,775", "2026-12-23"],
+          ["XWiki", "xwiki/xwiki-platform", "LGPL-2.1", "1,359", "2026-12-25"]
+        ]
+      }
+    },
+    {
+      "heading": "5. Choosing by Buyer Role & Team Size",
+      "paragraphs": [
+        "No single wiki rate card wins every scenario. The right shortlist depends on whether your priority is low seat cost, structured workspace editing, existing vendor bundling, or full self-hosting control."
+      ],
+      "bullets": [
+        "IT Directors (300 seats, predictable budget): benchmark Confluence Standard ($20,808/yr at 300-user tier) and Premium ($40,176/yr) directly against Notion Business and Slite Pro ($72,000/yr each). Request written quotes for SSO and audit controls before comparing final totals.",
+        "Operations Managers (25–100 seats, fast rollout): compare Notion Plus and Slite Basic ($3,000/yr at 25 seats; $12,000/yr at 100 seats) against lower-cost Zoho Learn ($1,200/yr at 25; $4,800/yr at 100) and Craft Team ($1,140/yr at 25; $4,560/yr at 100). Include flat-tier Papyrs only after confirming exact seat limits.",
+        "HR & Enablement Teams (onboarding & cross-team docs): verify whether you need a general internal wiki or an SOP/training platform with structured completion tracking (covered in our companion SOP & Knowledge Base pricing guide).",
+        "Engineering Ops (technical docs & self-hosting): weigh MIT-licensed BookStack (19,186 stars), Gollum (14,358 stars), and SilverBullet (6,892 stars), or AGPL-3.0 tools like Wiki.js (29,535 stars) and Docmost (22,739 stars), against $14,400/yr for Obsidian Sync at 300 seats (plus $8/site/mo per published site) or $20,808/yr for Confluence Standard."
+      ]
+    },
+    {
+      "heading": "6. Pre-Purchase Checklist for Internal Wiki Contracts",
+      "paragraphs": [
+        "Before approving an annual purchase order or migrating legacy documentation, walk through these seven checks with procurement, IT security, and the business owner."
+      ],
+      "bullets": [
+        "1. Pull a live quote for exact seat count: confirm volume tiers for Confluence below 300 users and seat caps for Papyrs flat plans.",
+        "2. Separate editors from view-only readers: verify whether inactive or read-only employees require paid full seats in your target plan.",
+        "3. Budget AI and publishing add-ons upfront: factor Slite Pro's 50 monthly credits/seat and Obsidian Publish's $8/site/mo fee outside the base user subtotal.",
+        "4. Test individual vs. team invoicing: confirm whether Capacities or Heptabase offer centralized admin billing before standardizing across a department.",
+        "5. Check annual discount mechanics and renewal caps: switching from monthly to annual saves $2,400–$10,800/yr across common 100–300-seat wikis, but verify how mid-year seat additions are prorated.",
+        "6. Validate export formats during the free pilot: run a test export from Confluence (Free 10 users), Fibery (Free 10 users), Notion, or Craft before moving hundreds of pages.",
+        "7. Review OSS license obligations with counsel: verify AGPL-3.0, GPL-2.0, or LGPL-2.1 compliance requirements internally, and skip assuming clean SPDX status for NOASSERTION repositories."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do Confluence Standard ($5.78) and Premium ($11.16) only show verified totals at 300 users in this guide?",
+      "a": "Atlassian uses volume-tiered pricing where per-user rates vary by headcount bracket. Our verified 2026 rate card captures Standard at $5.78/user/mo ($20,808/yr for 300 users) and Premium at $11.16/user/mo ($40,176/yr for 300 users) specifically at the 300-user tier, with up to a 17% annual discount compared with monthly billing ($6.96/user/mo on Standard). Rather than projecting unverified 25- or 100-seat figures, smaller teams should check Atlassian's live calculator for their exact bracket."
+    },
+    {
+      "q": "How do Notion and Slite compare directly on price at 25, 100, and 300 seats?",
+      "a": "Their published annual entry and mid tiers match dollar for dollar. Notion Plus and Slite Basic both cost $10/user/mo annual ($12 monthly), totaling $3,000/yr for 25 seats, $12,000/yr for 100 seats, and $36,000/yr for 300 seats. Notion Business and Slite Pro both cost $20/user/mo annual ($6,000/yr, $24,000/yr, and $72,000/yr), with Slite Pro explicitly bundling 50 monthly credits per seat. Both move to custom quotes at Enterprise."
+    },
+    {
+      "q": "Is Obsidian Sync at $4/user/mo always the lowest-cost wiki choice for a 100-seat team?",
+      "a": "On pure annual list pricing, Craft Team ($3.80/member/mo, $4,560/yr for 100 seats) edges out both Obsidian Sync and Zoho Learn ($4/user/mo each, $4,800/yr for 100 seats). Obsidian also bills Publish separately at $8/site/mo annual ($10/mo monthly) if you need browser-accessible published sites, so buyers must count both lines and evaluate whether a local-first note workflow suits non-technical staff."
+    },
+    {
+      "q": "Why are Outline, AFFiNE, and MediaWiki excluded from the open-source wiki table?",
+      "a": "GitHub license metadata for toeverything/AFFiNE (83,291 stars), outline/outline (41,679 stars), onyx-dot-app/onyx (33,923 stars), TiddlyWiki/TiddlyWiki5 (8,722 stars), and wikimedia/mediawiki (5,272 stars) reports NOASSERTION instead of a standard SPDX identifier. ShelfGuillemot includes only the 13 repositories with verified clean SPDX identifiers (349,458 total stars); teams evaluating NOASSERTION projects should ask legal counsel to review the raw license files directly."
+    }
+  ],
+  "sources": [
+    { "label": "Confluence Official Pricing", "url": "https://www.atlassian.com/software/confluence/pricing" },
+    { "label": "Notion Official Pricing", "url": "https://www.notion.com/pricing" },
+    { "label": "Slite Official Pricing", "url": "https://slite.com/pricing" },
+    { "label": "Craft Official Pricing", "url": "https://www.craft.do/pricing" },
+    { "label": "Fibery Official Pricing", "url": "https://fibery.io/pricing" },
+    { "label": "Tana Official Pricing", "url": "https://tana.inc/pricing" },
+    { "label": "Obsidian Official Pricing", "url": "https://obsidian.md/pricing" },
+    { "label": "Zoho Learn Official Pricing", "url": "https://www.zoho.com/learn/pricing.html" },
+    { "label": "Papyrs Official Pricing", "url": "https://papyrs.com/pricing" },
+    { "label": "Heptabase Official Pricing", "url": "https://heptabase.com/pricing" },
+    { "label": "Capacities Official Pricing", "url": "https://capacities.io/pricing" }
+  ]
+}

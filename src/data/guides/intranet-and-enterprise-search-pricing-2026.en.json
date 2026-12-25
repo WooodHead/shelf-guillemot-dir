@@ -1,0 +1,369 @@
+{
+  "slug": "intranet-and-enterprise-search-pricing-2026",
+  "title": "2026 Employee Intranet & Enterprise Search Pricing Guide",
+  "subtitle": "Published flat-tier frontline hubs and AI answer bots compared with 61 quote-only enterprise intranet and workplace search platforms across 30-, 100-, and 300-seat scenarios.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference verified on 2026-12-25 only; NOT HR legal advice, policy compliance sign-off, or information-security certification. Confirm final user limits, add-on fees, and enterprise contracts directly on each vendor's official pricing page.",
+  "sections": [
+    {
+      "heading": "Why Most Intranet & Enterprise Search Vendors Hide Rate Cards",
+      "paragraphs": [
+        "Across the 180 platforms indexed in ShelfGuillemot, 135 are quote-only (75%). That ratio rises sharply in employee intranets and enterprise workplace search, where nearly every mid-market and large-org vendor routes buyers through a sales demo instead of publishing USD rates.",
+        "Out of 35 platforms in the employee-intranet category, 34 are quote-only and only 1 (Connecteam) publishes a live rate card. Out of 32 platforms in enterprise-search, 27 are quote-only and 5 publish flat-tier rates (Chatbase, CustomGPT.ai, MyAskAI, Recall, and Saner.AI). Neither category contains any clean-SPDX open-source repository in our 2026 catalog."
+      ],
+      "bullets": [
+        "Published total across ShelfGuillemot: 19 commercial + 13 freemium + 13 clean-SPDX open-source tools (45 priced or open-source entries out of 180).",
+        "Cross-category flat-tier bridges: Papyrs (listed under internal-wiki) includes a dedicated Company Intranet tier, and Klutch (listed under knowledge-base) serves lightweight internal Q&A teams starting at $5/mo.",
+        "Quote-only buyers still benefit from published anchors: rate cards from Connecteam, Papyrs, Chatbase, CustomGPT.ai, MyAskAI, Confluence, Notion, and Helpjuice establish a clear ceiling before negotiating enterprise quotes."
+      ]
+    },
+    {
+      "heading": "2026 Published Flat-Tier Intranet & AI Answer Bot Rate Cards",
+      "paragraphs": [
+        "All figures below come strictly from live official vendor pricing pages checked on 2026-12-25. Annual billing rates represent the monthly-equivalent USD price when paid yearly."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Catalog Category",
+          "Model",
+          "Entry Plan (Annual / Monthly)",
+          "Published Tier Ladder & Notes"
+        ],
+        "rows": [
+          [
+            "Connecteam",
+            "employee-intranet",
+            "freemium / flat_tier",
+            "Basic $29/mo annual ($35/mo monthly)",
+            "Free $0; Basic covers first 30 users (+$0.80–$1/extra user); Advanced $49/mo annual ($59/mo monthly)."
+          ],
+          [
+            "Papyrs",
+            "internal-wiki",
+            "commercial / flat_tier",
+            "Team Wiki $89/mo annual ($99/mo monthly)",
+            "Team Wiki $89/$99; Company Wiki $347/$386; Company Intranet $899/mo annual ($999/mo monthly)."
+          ],
+          [
+            "Klutch",
+            "knowledge-base",
+            "freemium / flat_tier",
+            "Pro $5/mo annual ($5/mo monthly)",
+            "Free $0; paid starter tiers from $5/mo for canned responses and lightweight team KB."
+          ],
+          [
+            "Chatbase",
+            "enterprise-search",
+            "commercial / flat_tier",
+            "Hobby $32/mo annual ($40/mo monthly)",
+            "Hobby $32/$40 ($384/yr annual); Basic $120/$150 ($1,440/yr); Business $400/$500 ($4,800/yr)."
+          ],
+          [
+            "CustomGPT.ai",
+            "enterprise-search",
+            "commercial / flat_tier",
+            "Standard $89.10/mo annual ($99/mo monthly)",
+            "10% off annual billing ($1,069.20/yr vs $1,188/yr monthly); Premium $499/mo ($5,988 per 12 months)."
+          ],
+          [
+            "MyAskAI",
+            "enterprise-search",
+            "commercial / flat_tier",
+            "Pro $130/mo annual ($199/mo monthly)",
+            "Annual saves $69/mo ($1,560/yr vs $2,388/yr monthly); optional white-label add-on +$49/mo (+$588/yr)."
+          ],
+          [
+            "Saner.AI",
+            "enterprise-search",
+            "freemium / flat_tier",
+            "Starter $8/mo annual ($12/mo monthly)",
+            "Free $0; Starter $8/$12 ($96/yr annual); Standard $16/mo annual ($20/mo monthly) for notes, email, and recall."
+          ],
+          [
+            "Recall",
+            "enterprise-search",
+            "freemium / flat_tier",
+            "Plus $10/mo annual ($12/mo monthly)",
+            "Free $0; Plus $10/mo annual ($120/yr); Max $38/mo annual ($456/yr) for personal knowledge graph and summaries."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "30-Seat, 100-Seat, and 300-Seat Cost Trade-Offs (Annual Billing)",
+      "paragraphs": [
+        "Comparing flat-tier hubs directly against per-seat wikis shows where pricing diverges as headcount grows. Connecteam's Basic extra-user formula scales slowly for frontline staff, whereas per-member wikis double or triple at 100 and 300 seats.",
+        "For AI answer bots (Chatbase, CustomGPT.ai, MyAskAI), pricing tracks plan tiers and usage limits rather than every reader account. Meanwhile, Saner.AI and Recall target smaller workspaces or individual knowledge retrieval rather than company-wide directory rollouts. All figures below use published 2026 annual rates; verify overage caps and feature gates with each vendor."
+      ],
+      "table": {
+        "headers": [
+          "Platform / Plan",
+          "Pricing Basis",
+          "30 Seats (mo / yr)",
+          "100 Seats (mo / yr)",
+          "300 Seats (mo / yr)"
+        ],
+        "rows": [
+          [
+            "Connecteam Basic",
+            "Flat first 30 + $0.80–$1/extra",
+            "$29/mo ($348/yr)",
+            "$85–$99/mo ($1,020–$1,188/yr)*",
+            "$245–$299/mo ($2,940–$3,588/yr)*"
+          ],
+          [
+            "Papyrs Company Wiki / Intranet",
+            "Published flat tiers",
+            "Team Wiki $89/mo ($1,068/yr)",
+            "Company Wiki $347/mo ($4,164/yr)",
+            "Company Intranet $899/mo ($10,788/yr)"
+          ],
+          [
+            "Chatbase Hobby / Basic / Business",
+            "Flat RAG bot tier",
+            "$32/mo ($384/yr) Hobby",
+            "$120/mo ($1,440/yr) Basic",
+            "$400/mo ($4,800/yr) Business"
+          ],
+          [
+            "CustomGPT.ai Standard / Premium",
+            "Flat RAG bot tier",
+            "$89.10/mo ($1,069.20/yr) Std",
+            "$89.10/mo ($1,069.20/yr) Std",
+            "$499/mo ($5,988/12 mo) Prem"
+          ],
+          [
+            "MyAskAI Pro (+ optional white-label)",
+            "Flat RAG bot tier",
+            "$130/mo ($1,560/yr) Pro",
+            "$130/mo ($1,560/yr) Pro",
+            "$179/mo ($2,148/yr) Pro + WL"
+          ],
+          [
+            "Helpjuice (KB flat benchmark)",
+            "Flat user-band tier",
+            "$249/mo ($2,988/yr)",
+            "$449/mo ($5,388/yr)",
+            "$799/mo ($9,588/yr) unlimited"
+          ],
+          [
+            "Confluence Standard (wiki benchmark)",
+            "$5.78/user/mo annual",
+            "$173.40/mo ($2,080.80/yr)",
+            "$578.00/mo ($6,936.00/yr)",
+            "$1,734.00/mo ($20,808.00/yr)"
+          ],
+          [
+            "Notion Plus (wiki benchmark)",
+            "$10/seat/mo annual",
+            "$300/mo ($3,600/yr)",
+            "$1,000/mo ($12,000/yr)",
+            "$3,000/mo ($36,000/yr)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Reading the 30 / 100 / 300-Seat Benchmark Honestly",
+      "paragraphs": [
+        "The table above illustrates budget mechanics rather than feature parity. Connecteam's 100-seat and 300-seat rows (*) are rate-card projections using the published +$0.80–$1/extra user range above the first 30 users; confirm whether Advanced ($49/mo annual baseline) or enterprise modules are required for your rollout.",
+        "For comparison, Papyrs tier assignments above pair Team Wiki, Company Wiki, and Company Intranet with progressively larger team budgets; check Papyrs's live pricing page for exact user allowances per tier before committing. Similarly, RAG answer bots (Chatbase, CustomGPT.ai, MyAskAI) do not replace HR directories, employee feeds, or permissioned wiki editing—teams often pair one bot tier with Confluence Standard, Notion Plus, or a flat KB.",
+        "At 300 seats, Confluence Premium lists $11.16/user/mo on annual billing ($3,348/mo or $40,176/yr), giving buyers a realistic published enterprise wiki reference point before entering custom negotiations."
+      ]
+    },
+    {
+      "heading": "Quote-Only Enterprise Intranet & Workplace Search Landscape",
+      "paragraphs": [
+        "When organizations move beyond flat-tier hubs and single-source RAG bots into company-wide permissions, cross-app connectors, automated IT/HR ticketing, or multilingual internal communications, most ShelfGuillemot listings require a custom sales quote."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Catalog Category",
+          "Pricing Mode",
+          "Typical Procurement Scope"
+        ],
+        "rows": [
+          [
+            "Guru",
+            "knowledge-base",
+            "Quote-only",
+            "Verified company knowledge cards and internal AI answers across browser and chat tools."
+          ],
+          [
+            "Glean",
+            "enterprise-search",
+            "Quote-only",
+            "Cross-app workplace search and permission-aware internal AI answers."
+          ],
+          [
+            "Moveworks",
+            "enterprise-search",
+            "Quote-only",
+            "Enterprise workplace search paired with internal AI support automation."
+          ],
+          [
+            "Dashworks",
+            "enterprise-search",
+            "Quote-only",
+            "Workplace search and internal AI answers across connected work apps."
+          ],
+          [
+            "Elastic Workplace Search",
+            "enterprise-search",
+            "Quote-only",
+            "Enterprise search infrastructure and workplace index connectors."
+          ],
+          [
+            "Staffbase",
+            "employee-intranet",
+            "Quote-only",
+            "Employee intranet, corporate comms, and frontline mobile hub."
+          ],
+          [
+            "Simpplr",
+            "employee-intranet",
+            "Quote-only",
+            "Employee intranet platform centered on internal comms and adoption."
+          ],
+          [
+            "Workvivo",
+            "employee-intranet",
+            "Quote-only",
+            "Social employee intranet and frontline communications hub."
+          ],
+          [
+            "Firstup",
+            "employee-intranet",
+            "Quote-only",
+            "Workforce communications platform and employee intranet hub."
+          ],
+          [
+            "LumApps",
+            "employee-intranet",
+            "Quote-only",
+            "Enterprise employee intranet integrated with workplace suites."
+          ],
+          [
+            "Interact",
+            "employee-intranet",
+            "Quote-only",
+            "Employee intranet software for comms and internal knowledge."
+          ],
+          [
+            "Microsoft Viva Engage",
+            "employee-intranet",
+            "Quote-only",
+            "Employee comms and community hub tied to Microsoft 365 licensing."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Flat-Tier Self-Serve vs Quote-Only Enterprise: Practical Buying Checklist",
+      "paragraphs": [
+        "Most buyers waste weeks scheduling demos with quote-only vendors before checking whether a published flat-tier product already covers 80% of daily workflows. Run this short filter before requesting custom quotes."
+      ],
+      "bullets": [
+        "Choose a flat-tier frontline hub (Connecteam) when shift workers need mobile access, updates, and simple checklists without heavy per-seat wiki spend.",
+        "Choose a flat-tier intranet/wiki (Papyrs) or KB (Helpjuice, Klutch) when predictable monthly or annual billing matters more than custom SSO negotiations.",
+        "Pair a flat-tier RAG answer bot (Chatbase, CustomGPT.ai, MyAskAI) with existing docs when the core pain is answering repeat questions from uploaded manuals or help pages—remember MyAskAI adds +$49/mo for white-label branding.",
+        "Reserve quote-only enterprise evaluations (Glean, Moveworks, Staffbase, Simpplr, Workvivo, Guru) for teams with cross-app permission inheritance requirements, dedicated procurement teams, or multi-region internal communications mandates.",
+        "Always ask quote-only vendors for: minimum seat commitment, annual price-escalation cap, connector fees, AI query overages, and whether read-only frontline users cost the same as editors."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which employee intranet tools publish live USD prices in 2026?",
+      "a": "Among the 35 platforms in ShelfGuillemot's employee-intranet category, only Connecteam publishes a live rate card (Free $0; Basic $29/mo annual or $35/mo monthly for the first 30 users, +$0.80–$1/extra user; Advanced $49/mo annual / $59/mo monthly). Cross-category alternative Papyrs (listed under internal-wiki) also publishes flat tiers including Team Wiki ($89/$99), Company Wiki ($347/$386), and Company Intranet ($899/$999)."
+    },
+    {
+      "q": "How do MyAskAI, CustomGPT.ai, and Chatbase compare on annual pricing?",
+      "a": "Annual entry rates start at Chatbase Hobby $32/mo ($384/yr; Basic $120/mo; Business $400/mo), CustomGPT.ai Standard $89.10/mo ($1,069.20/yr after 10% annual discount; Premium $499/mo), and MyAskAI Pro $130/mo ($1,560/yr vs $199/mo monthly, with an optional +$49/mo white-label add-on)."
+    },
+    {
+      "q": "Why are Guru, Glean, Staffbase, Simpplr, Workvivo, and Moveworks marked quote-only?",
+      "a": "On 2026-12-25, none of these vendors listed a single standardized self-serve rate card matching our published-tier audit rules. Their pricing depends on headcount bands, connected data sources, implementation scope, and enterprise terms, so ShelfGuillemot flags them as quote-only rather than displaying guessed numbers."
+    },
+    {
+      "q": "Are Saner.AI and Recall meant for 300-seat enterprise search?",
+      "a": "No. Both publish low-cost flat-tier plans (Saner.AI Starter $8/mo annual / Standard $16/mo annual; Recall Plus $10/mo annual / Max $38/mo annual) aimed at personal or small-scale note recall, email/web summaries, and individual knowledge graphs rather than company-wide permissioned workplace search."
+    },
+    {
+      "q": "Is there an open-source employee intranet or enterprise search tool in ShelfGuillemot's main catalog?",
+      "a": "No. All 13 clean-SPDX open-source repositories in the catalog sit in internal-wiki (9) or knowledge-base (4). Enterprise search repository onyx-dot-app/onyx returned NOASSERTION in automated SPDX detection and is therefore excluded from the main catalog pending independent license review."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Connecteam Pricing",
+      "url": "https://connecteam.com/pricing/"
+    },
+    {
+      "label": "Papyrs Pricing",
+      "url": "https://papyrs.com/pricing"
+    },
+    {
+      "label": "Klutch Pricing",
+      "url": "https://klutch.app/pricing"
+    },
+    {
+      "label": "Chatbase Pricing",
+      "url": "https://www.chatbase.co/pricing"
+    },
+    {
+      "label": "CustomGPT.ai Pricing",
+      "url": "https://customgpt.ai/pricing/"
+    },
+    {
+      "label": "MyAskAI Pricing",
+      "url": "https://myaskai.com/pricing"
+    },
+    {
+      "label": "Saner.AI Pricing",
+      "url": "https://www.saner.ai/pricing"
+    },
+    {
+      "label": "Recall Pricing",
+      "url": "https://www.getrecall.ai/pricing"
+    },
+    {
+      "label": "Helpjuice Pricing",
+      "url": "https://helpjuice.com/pricing"
+    },
+    {
+      "label": "Atlassian Confluence Pricing",
+      "url": "https://www.atlassian.com/software/confluence/pricing"
+    },
+    {
+      "label": "Notion Pricing",
+      "url": "https://www.notion.com/pricing"
+    },
+    {
+      "label": "Guru Official Site",
+      "url": "https://www.getguru.com"
+    },
+    {
+      "label": "Glean Official Site",
+      "url": "https://www.glean.com"
+    },
+    {
+      "label": "Staffbase Official Site",
+      "url": "https://staffbase.com"
+    },
+    {
+      "label": "Simpplr Official Site",
+      "url": "https://www.simpplr.com"
+    },
+    {
+      "label": "Workvivo Official Site",
+      "url": "https://www.workvivo.com"
+    },
+    {
+      "label": "Moveworks Official Site",
+      "url": "https://www.moveworks.com"
+    }
+  ]
+}

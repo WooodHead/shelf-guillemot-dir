@@ -1,0 +1,77 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "shelf-guillemot-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "dist/client",
+    "binding": "ASSETS"
+  },
+  "env": {
+    "dev": {
+      "name": "shelf-guillemot-dir-dev",
+      "routes": [
+        {
+          "pattern": "shelfguillemot-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "28184addf24d517116e901a038e83668"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "shelf-guillemot-dir-db-dev",
+          "database_id": "9818b1c3-2fa1-4945-a610-c8dab29de604"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ]
+    },
+    "prod": {
+      "name": "shelf-guillemot-dir",
+      "routes": [
+        {
+          "pattern": "shelfguillemot.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "triggers": {
+        "crons": [
+          "29 16 * * *"
+        ]
+      },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "28184addf24d517116e901a038e83668"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "shelf-guillemot-dir-db",
+          "database_id": "9b6261cf-24ed-4dc2-b3d9-fa620762ac3f"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ]
+    }
+  }
+}
