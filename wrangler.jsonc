@@ -47,6 +47,10 @@
         {
           "pattern": "shelfguillemot.windseed.app/*",
           "zone_name": "windseed.app"
+        },
+        {
+          "pattern": "shelfguillemot-dev.windseed.app/*",
+          "zone_name": "windseed.app"
         }
       ],
       "triggers": {
